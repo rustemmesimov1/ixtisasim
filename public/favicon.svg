@@ -1,0 +1,24 @@
+<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <!-- Graduation cap -->
+  <path d="M256 80 L450 180 L450 200 Q450 220 430 220 L82 220 Q62 220 62 200 L62 180 Z" fill="#003d5c" stroke="#003d5c" stroke-width="2"/>
+  
+  <!-- Cap bill/brim curve -->
+  <path d="M100 200 Q256 280 412 200" fill="none" stroke="#003d5c" stroke-width="15" opacity="0.3"/>
+  
+  <!-- Tassel string -->
+  <line x1="380" y1="200" x2="380" y2="260" stroke="#003d5c" stroke-width="6"/>
+  
+  <!-- Tassel ball -->
+  <circle cx="380" cy="240" r="12" fill="#003d5c"/>
+  
+  <!-- Tassel -->
+  <path d="M380 260 L360 340 Q360 360 380 360 Q400 360 400 340 Z" fill="#ffa500" stroke="#ffa500" stroke-width="2"/>
+  
+  <!-- Star in center -->
+  <g transform="translate(256, 240)">
+    <!-- Star points -->
+    <path d="M0,-50 L12,-15 L50,-15 L25,10 L37,45 L0,20 L-37,45 L-25,10 L-50,-15 L-12,-15 Z" fill="#20b2aa" stroke="#20b2aa" stroke-width="1"/>
+    <!-- Star center circle -->
+    <circle cx="0" cy="0" r="8" fill="#003d5c"/>
+  </g>
+</svg>

@@ -1,0 +1,162 @@
+{
+  "1. Tibb": {
+    "universitetler": {
+      "Azərbaycan Tibb Uni (İngilis)": {"Dövlət": 681.4, "Ödənişli": 681.4},
+      "Azərbaycan Tibb Uni (Azərbaycan)": {"Dövlət": 605.1, "Ödənişli": 605.1},
+      "Naxçıvan Dövlət Uni (İngilis)": {"Dövlət": 579.6, "Ödənişli": 579.6},
+      "Naxçıvan Dövlət Uni (Azərbaycan)": {"Dövlət": 577.4, "Ödənişli": 573.4}
+    },
+    "lazimi_bacariqlar": ["tibbi biliklər", "etik davranış", "stress idarəetməsi", "məsuliyyət"],
+    "is_imkanlari": ["Həkim-terapevt", "Cərrah", "Xəstəxana rəhbəri"],
+    "ortalama_maas": {"junior": "800-1500 AZN", "senior": "5000+ AZN"}
+  },
+
+  "2. Stomatologiya": {
+    "universitetler": {
+      "Azərbaycan Tibb Uni": {"Dövlət": 589.4, "Ödənişli": 589.4},
+      "Naxçıvan Dövlət Uni": {"Dövlət": 569.0, "Ödənişli": 569.0}
+    },
+    "lazimi_bacariqlar": ["incə motorika", "estetik baxış", "diaqnostika"],
+    "is_imkanlari": ["Stomatolog", "Ortodont", "Diş texniki"],
+    "ortalama_maas": {"junior": "1000-2000 AZN", "senior": "6000+ AZN"}
+  },
+
+  "3. Psixologiya": {
+    "universitetler": {
+      "Bakı Dövlət Uni (İngilis)": {"Dövlət": 551.9, "Ödənişli": 551.9},
+      "Bakı Dövlət Uni (Azərbaycan)": {"Dövlət": 497.9, "Ödənişli": 497.9},
+      "Xəzər Uni (İngilis)": {"Dövlət": 496.3, "Ödənişli": 496.3},
+      "Odlar Yurdu Uni": {"Dövlət": 463.4, "Ödənişli": 200.0},
+      "Qərbi Kaspi Uni (İngilis)": {"Dövlət": 456.6, "Ödənişli": 292.4},
+      "Qərbi Kaspi Uni (Azərbaycan)": {"Dövlət": 462.3, "Ödənişli": 200.0},
+      "Naxçıvan Dövlət Uni": {"Dövlət": 459.4, "Ödənişli": 394.0},
+      "Bakı Slavyan Uni": {"Dövlət": 453.2, "Ödənişli": 440.1},
+      "Sumqayıt Dövlət Uni": {"Dövlət": 462.5, "Ödənişli": 304.0},
+      "Qarabağ Uni": {"Dövlət": 425.3, "Ödənişli": 425.3}
+    },
+    "lazimi_bacariqlar": ["dinləmə", "empatiya", "analitik düşüncə", "məxfiliyin qorunması"],
+    "is_imkanlari": ["Klinik psixoloq", "HR mütəxəssisi", "Məktəb psixoloqu"],
+    "ortalama_maas": {"junior": "600-1000 AZN", "senior": "3000+ AZN"}
+  },
+
+  "4. Əczaçılıq": {
+    "universitetler": {
+      "Azərbaycan Tibb Uni": {"Dövlət": 540.5, "Ödənişli": 540.5},
+      "Naxçıvan Dövlət Uni": {"Dövlət": 507.3, "Ödənişli": 507.3},
+      "Aqrar Uni (ADAU)": {"Dövlət": 230.7, "Ödənişli": 200.0}
+    },
+    "lazimi_bacariqlar": ["farmakologiya", "kimyəvi analiz", "dəqiqlik"],
+    "is_imkanlari": ["Əczaçı", "Dərman texnoloqu", "Aptek müdiri"],
+    "ortalama_maas": {"junior": "500-800 AZN", "senior": "2000+ AZN"}
+  },
+
+  "5. Fizioterapiya və tibbi reabilitasiya": {
+    "universitetler": {
+      "Azərbaycan Tibb Uni": {"Dövlət": 582.2, "Ödənişli": 573.8}
+    },
+    "lazimi_bacariqlar": ["fiziki dözümlülük", "reabilitasiya metodları", "insan anatomiyası"],
+    "is_imkanlari": ["Fizioterapevt", "Reabilitoloq"],
+    "ortalama_maas": {"junior": "700-1000 AZN", "senior": "2500+ AZN"}
+  },
+
+  "6. İctimai səhiyyə": {
+    "universitetler": {
+      "Azərbaycan Tibb Uni": {"Dövlət": 563.2, "Ödənişli": 563.2},
+      "Naxçıvan Dövlət Uni": {"Dövlət": 545.4, "Ödənişli": 545.4}
+    },
+    "lazimi_bacariqlar": ["epidemiologiya", "səhiyyənin idarə edilməsi", "statistika"],
+    "is_imkanlari": ["Səhiyyə müfəttişi", "Gigiyenist", "Səhiyyə meneceri"],
+    "ortalama_maas": {"junior": "600-900 AZN", "senior": "2000+ AZN"}
+  },
+
+  "7. Tibb bacısı işi": {
+    "universitetler": {
+      "Azərbaycan Tibb Uni": {"Dövlət": 501.8, "Ödənişli": 501.4},
+      "Naxçıvan Dövlət Uni": {"Dövlət": 503.3, "Ödənişli": 392.1}
+    },
+    "lazimi_bacariqlar": ["xəstəyə qulluq", "tibbi manipulyasiyalar", "səbr"],
+    "is_imkanlari": ["Baş tibb bacısı", "Hospis işçisi"],
+    "ortalama_maas": {"junior": "400-600 AZN", "senior": "1200+ AZN"}
+  },
+
+  "8. Kimya müəllimliyi": {
+    "universitetler": {
+      "Bakı Dövlət Uni": {"Dövlət": 416.3, "Ödənişli": 415.8},
+      "Pedaqoji Uni (ADPU)": {"Dövlət": 362.1, "Ödənişli": 200.0},
+      "Naxçıvan Dövlət Uni": {"Dövlət": 365.2, "Ödənişli": 264.0},
+      "Sumqayıt Dövlət Uni": {"Dövlət": 376.4, "Ödənişli": 200.0},
+      "Lənkəran Dövlət Uni": {"Dövlət": 457.7, "Ödənişli": 200.0},
+      "Xəzər Uni": {"Dövlət": 381.2, "Ödənişli": 200.0},
+      "Gəncə Dövlət Uni": {"Dövlət": 394.0, "Ödənişli": 200.0}
+    },
+    "lazimi_bacariqlar": ["laboratoriya təcrübələri", "pedaqogika", "elmi metodika"],
+    "is_imkanlari": ["Kimya müəllimi", "Laborant", "Repetitor"],
+    "ortalama_maas": {"junior": "500-800 AZN", "senior": "1500+ AZN"}
+  },
+
+  "9. Biologiya müəllimliyi": {
+    "universitetler": {
+      "Bakı Dövlət Uni": {"Dövlət": 389.3, "Ödənişli": 389.3},
+      "Naxçıvan Dövlət Uni": {"Dövlət": 404.0, "Ödənişli": 200.0},
+      "Pedaqoji Uni (ADPU)": {"Dövlət": 345.3, "Ödənişli": 200.0},
+      "Lənkəran Dövlət Uni": {"Dövlət": 358.1, "Ödənişli": 200.0},
+      "Xəzər Uni": {"Dövlət": 346.8, "Ödənişli": 200.0}
+    },
+    "lazimi_bacariqlar": ["botanika", "zoologiya", "təqdimat bacarığı"],
+    "is_imkanlari": ["Biologiya müəllimi", "Ekologiya üzrə təlimçi"],
+    "ortalama_maas": {"junior": "500-800 AZN", "senior": "1500+ AZN"}
+  },
+
+  "10. Biotexnologiya": {
+    "universitetler": {
+      "Bakı Dövlət Uni (İngilis)": {"Dövlət": 532.7, "Ödənişli": 532.7},
+      "Bakı Dövlət Uni (Azərbaycan)": {"Dövlət": 504.9, "Ödənişli": 472.1},
+      "Bakı Mühəndislik Uni": {"Dövlət": 504.8, "Ödənişli": 369.5},
+      "Aqrar Uni (ADAU)": {"Dövlət": null, "Ödənişli": 200.0}
+    },
+    "lazimi_bacariqlar": ["genetik mühəndislik", "mikrobiologiya", "bioinformatika"],
+    "is_imkanlari": ["Biotexnolq", "Tədqiqatçı-alim", "Qida texnoloqu"],
+    "ortalama_maas": {"junior": "800-1200 AZN", "senior": "3500+ AZN"}
+  },
+
+  "11. Kimya": {
+    "universitetler": {
+      "Bakı Dövlət Uni (İngilis)": {"Dövlət": 522.1, "Ödənişli": 522.1},
+      "Bakı Dövlət Uni (Azərbaycan)": {"Dövlət": 452.7, "Ödənişli": 452.7},
+      "Bakı Mühəndislik Uni (İngilis)": {"Dövlət": 442.8, "Ödənişli": 442.8},
+      "Naxçıvan Dövlət Uni": {"Dövlət": 414.5, "Ödənişli": 200.0},
+      "Sumqayıt Dövlət Uni": {"Dövlət": 397.6, "Ödənişli": 200.0}
+    },
+    "lazimi_bacariqlar": ["üzvi/qeyri-üzvi kimya", "spektroskopiya", "tədqiqat"],
+    "is_imkanlari": ["Kimyaçı-ekspert", "Laboratoriya rəhbəri", "Sənaye kimyaçısı"],
+    "ortalama_maas": {"junior": "600-1000 AZN", "senior": "2500+ AZN"}
+  },
+
+  "12. Baytarlıq təbabəti": {
+    "universitetler": {
+      "Aqrar Uni (İngilis)": {"Dövlət": 266.5, "Ödənişli": 266.5},
+      "Aqrar Uni (Azərbaycan)": {"Dövlət": 159.3, "Ödənişli": 150.0},
+      "Xəzər Uni": {"Dövlət": 246.5, "Ödənişli": 246.5},
+      "Naxçıvan Dövlət Uni": {"Dövlət": 227.5, "Ödənişli": 150.0},
+      "Lənkəran Dövlət Uni": {"Dövlət": 184.6, "Ödənişli": 150.0}
+    },
+    "lazimi_bacariqlar": ["heyvan anatomiyası", "vaksinasia", "cərrahiyyə"],
+    "is_imkanlari": ["Baytar həkim", "Zootexnik", "Karantin müfəttişi"],
+    "ortalama_maas": {"junior": "500-900 AZN", "senior": "2200+ AZN"}
+  },
+
+  "13. Ekologiya": {
+    "universitetler": {
+      "Bakı Dövlət Uni (İngilis)": {"Dövlət": 351.9, "Ödənişli": 351.9},
+      "Bakı Dövlət Uni (Azərbaycan)": {"Dövlət": 295.4, "Ödənişli": 293.5},
+      "İqtisad Uni (UNEC)": {"Dövlət": 278.4, "Ödənişli": 273.9},
+      "Mingəçevir Dövlət Uni": {"Dövlət": 298.5, "Ödənişli": 150.0},
+      "Sumqayıt Dövlət Uni": {"Dövlət": 251.5, "Ödənişli": 247.2},
+      "Qərbi Kaspi Uni": {"Dövlət": 219.7, "Ödənişli": 211.0},
+      "Odlar Yurdu Uni": {"Dövlət": 238.8, "Ödənişli": 234.3}
+    },
+    "lazimi_bacariqlar": ["ətraf mühitin mühafizəsi", "HSE", "ekoloji monitorinq"],
+    "is_imkanlari": ["Ekoloq", "HSE mütəxəssisi", "Ekoloji audit"],
+    "ortalama_maas": {"junior": "600-900 AZN", "senior": "2200+ AZN"}
+  }
+}

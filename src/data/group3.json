@@ -1,0 +1,378 @@
+{
+  "1. Hüquqşünaslıq": {
+    "universitetler": {
+      "DİA (Azərbaycan)": {"Dövlət": 659.0, "Ödənişli": 659.0},
+      "ADA (İngilis)": {"Dövlət": null, "Ödənişli": 627.4},
+      "BDU (İngilis)": {"Dövlət": 660.3, "Ödənişli": 660.3},
+      "BDU (Azərbaycan)": {"Dövlət": 613.9, "Ödənişli": 612.8},
+      "Gömrük Akad.": {"Dövlət": 618.7, "Ödənişli": 598.4},
+      "MAA (İngilis)": {"Dövlət": 616.1, "Ödənişli": 597.0},
+      "MAA (Azərbaycan)": {"Dövlət": 618.1, "Ödənişli": 583.8},
+      "Qarabağ Uni": {"Dövlət": 609.4, "Ödənişli": 609.4},
+      "NDU (Azərbaycan)": {"Dövlət": 617.8, "Ödənişli": 574.6}
+    },
+    "lazimi_bacariqlar": ["məntiqi təhlil", "natiqlik", "hüquqi yazı", "mübahisələrin həlli"],
+    "is_imkanlari": ["Vəkil", "Hakim", "Hüquq məsləhətçisi", "Notarius"],
+    "ortalama_maas": {"junior": "800-1200 AZN", "senior": "4000+ AZN"}
+  },
+
+  "2. Beynəlxalq münasibətlər": {
+    "universitetler": {
+      "DİA (Azərbaycan)": {"Dövlət": 507.2, "Ödənişli": 507.2},
+      "ADA (İngilis)": {"Dövlət": null, "Ödənişli": 538.5},
+      "BDU (İngilis)": {"Dövlət": 481.5, "Ödənişli": 481.5},
+      "UNEC (İngilis)": {"Dövlət": 468.0, "Ödənişli": 425.3},
+      "UNEC (Türk)": {"Dövlət": 469.6, "Ödənişli": 364.5},
+      "ADU (Azərbaycan)": {"Dövlət": 480.2, "Ödənişli": 363.8},
+      "Qarabağ Uni": {"Dövlət": 408.4, "Ödənişli": 408.4},
+      "NDU (Azərbaycan)": {"Dövlət": 497.7, "Ödənişli": 280.3}
+    },
+    "lazimi_bacariqlar": ["diplomatiya", "xarici dillər", "siyasi təhlil", "beynəlxalq hüquq"],
+    "is_imkanlari": ["Diplomat", "Xarici əlaqələr mütəxəssisi", "Beynəlxalq təşkilat işçisi"],
+    "ortalama_maas": {"junior": "700-1100 AZN", "senior": "3500+ AZN"}
+  },
+
+  "3. Dövlət və ictimai münasibətlər": {
+    "universitetler": {
+      "DİA (Azərbaycan)": {"Dövlət": 604.4, "Ödənişli": 604.4},
+      "ADA (İngilis)": {"Dövlət": null, "Ödənişli": 589.1},
+      "BDU (İngilis)": {"Dövlət": 602.1, "Ödənişli": 582.3},
+      "BDU (Azərbaycan)": {"Dövlət": 601.9, "Ödənişli": 536.4},
+      "NDU (Azərbaycan)": {"Dövlət": 603.3, "Ödənişli": 453.2}
+    },
+    "lazimi_bacariqlar": ["ictimai idarəetmə", "strateji kommunikasiya", "PR", "analitik hesabatlılıq"],
+    "is_imkanlari": ["Dövlət qulluqçusu", "İctimaiyyətlə əlaqələr meneceri", "Siyasi məsləhətçi"],
+    "ortalama_maas": {"junior": "800-1200 AZN", "senior": "3000+ AZN"}
+  },
+
+  "4. Xarici dil müəllimliyi (İngilis dili)": {
+    "universitetler": {
+      "ADPU (Azərbaycan)": {"Dövlət": 542.4, "Ödənişli": 449.9},
+      "ADU (Azərbaycan)": {"Dövlət": 540.6, "Ödənişli": 453.1},
+      "SDU (Azərbaycan)": {"Dövlət": 569.2, "Ödənişli": 433.3},
+      "MDU (Azərbaycan)": {"Dövlət": 560.7, "Ödənişli": 412.7},
+      "LDU (Azərbaycan)": {"Dövlət": 540.7, "Ödənişli": 390.5}
+    },
+    "lazimi_bacariqlar": ["akademik ingilis dili", "pedaqogika", "metodika", "təqdimat bacarığı"],
+    "is_imkanlari": ["Müəllim", "Tərcüməçi", "IT və biznes üçün ingilis dili təlimçisi"],
+    "ortalama_maas": {"junior": "600-1000 AZN", "senior": "2000+ AZN"}
+  },
+
+  "4b. Xarici dil müəllimliyi (Alman dili)": {
+    "universitetler": {
+      "ADU (Azərbaycan)": {"Dövlət": 544.0, "Ödənişli": 376.0}
+    },
+    "lazimi_bacariqlar": ["akademik alman dili", "pedaqogika", "metodika", "təqdimat bacarığı"],
+    "is_imkanlari": ["Müəllim", "Tərcüməçi", "Alman dili təlimçisi"],
+    "ortalama_maas": {"junior": "600-1000 AZN", "senior": "2000+ AZN"}
+  },
+
+  "4c. Xarici dil müəllimliyi (Fransız dili)": {
+    "universitetler": {
+      "ADU (Azərbaycan)": {"Dövlət": null, "Ödənişli": 284.8}
+    },
+    "lazimi_bacariqlar": ["akademik fransız dili", "pedaqogika", "metodika", "təqdimat bacarığı"],
+    "is_imkanlari": ["Müəllim", "Tərcüməçi", "Fransız dili təlimçisi"],
+    "ortalama_maas": {"junior": "600-1000 AZN", "senior": "2000+ AZN"}
+  },
+
+  "4d. Xarici dil müəllimliyi (Rus dili)": {
+    "universitetler": {
+      "BSU (Azərbaycan)": {"Dövlət": 575.6, "Ödənişli": 277.4}
+    },
+    "lazimi_bacariqlar": ["akademik rus dili", "pedaqogika", "metodika", "təqdimat bacarığı"],
+    "is_imkanlari": ["Müəllim", "Tərcüməçi", "Rus dili təlimçisi"],
+    "ortalama_maas": {"junior": "600-1000 AZN", "senior": "2000+ AZN"}
+  },
+
+  "5. İbtidai sinif müəllimliyi": {
+    "universitetler": {
+      "ADPU (Azərbaycan)": {"Dövlət": 462.9, "Ödənişli": 389.1},
+      "ADPU (İngilis)": {"Dövlət": 463.7, "Ödənişli": 433.1},
+      "Qarabağ Uni": {"Dövlət": 439.4, "Ödənişli": 439.4},
+      "BSU (Azərbaycan)": {"Dövlət": 476.8, "Ödənişli": 384.3},
+      "ADU (İngilis)": {"Dövlət": 490.0, "Ödənişli": 490.0},
+      "Xəzər Uni (Azərbaycan)": {"Dövlət": 464.0, "Ödənişli": 287.0},
+      "NMİ (Azərbaycan)": {"Dövlət": 463.6, "Ödənişli": 224.7}
+    },
+    "lazimi_bacariqlar": ["uşaq psixologiyası", "səbr", "yaradıcı tədris", "kommunikasiya"],
+    "is_imkanlari": ["İbtidai sinif müəllimi", "Tərbiyəçi", "Repetitor"],
+    "ortalama_maas": {"junior": "500-800 AZN", "senior": "1500+ AZN"}
+  },
+
+  "6. Tərcümə (İngilis dili)": {
+    "universitetler": {
+      "ADU (Azərbaycan)": {"Dövlət": 504.3, "Ödənişli": 504.3},
+      "BSU (Azərbaycan)": {"Dövlət": 473.6, "Ödənişli": 415.5},
+      "ATMU (Azərbaycan)": {"Dövlət": 480.5, "Ödənişli": 355.1},
+      "NDU (Azərbaycan)": {"Dövlət": 475.9, "Ödənişli": 332.1},
+      "GDU (Azərbaycan)": {"Dövlət": 475.5, "Ödənişli": 318.7},
+      "Azərbaycan Uni": {"Dövlət": null, "Ödənişli": 200.0},
+      "Odlar Yurdu Uni": {"Dövlət": null, "Ödənişli": 200.0},
+      "Biznes Uni": {"Dövlət": null, "Ödənişli": 200.0},
+      "Kooperasiya Uni": {"Dövlət": null, "Ödənişli": 200.0}
+    },
+    "lazimi_bacariqlar": ["sinxron və yazılı tərcümə", "terminoloji lüğət", "mədəniyyətlərarası kommunikasiya"],
+    "is_imkanlari": ["Tərcüməçi", "Beynəlxalq təşkilatlarda koordinator", "Redaktor"],
+    "ortalama_maas": {"junior": "700-1100 AZN", "senior": "3000+ AZN"}
+  },
+
+  "6b. Tərcümə (Koreya dili)": {
+    "universitetler": {
+      "ADU (Azərbaycan)": {"Dövlət": 519.4, "Ödənişli": 519.4}
+    },
+    "lazimi_bacariqlar": ["sinxron və yazılı tərcümə", "terminoloji lüğət", "mədəniyyətlərarası kommunikasiya"],
+    "is_imkanlari": ["Tərcüməçi", "Beynəlxalq təşkilatlarda koordinator", "Redaktor"],
+    "ortalama_maas": {"junior": "700-1100 AZN", "senior": "3000+ AZN"}
+  },
+
+  "6c. Tərcümə (Alman dili)": {
+    "universitetler": {
+      "ADU (Azərbaycan)": {"Dövlət": 496.5, "Ödənişli": 496.5},
+      "BSU (Azərbaycan)": {"Dövlət": 495.7, "Ödənişli": 315.5}
+    },
+    "lazimi_bacariqlar": ["sinxron və yazılı tərcümə", "terminoloji lüğət", "mədəniyyətlərarası kommunikasiya"],
+    "is_imkanlari": ["Tərcüməçi", "Beynəlxalq təşkilatlarda koordinator", "Redaktor"],
+    "ortalama_maas": {"junior": "700-1100 AZN", "senior": "3000+ AZN"}
+  },
+
+  "6d. Tərcümə (İspan dili)": {
+    "universitetler": {
+      "ADU (Azərbaycan)": {"Dövlət": 475.6, "Ödənişli": 422.6}
+    },
+    "lazimi_bacariqlar": ["sinxron və yazılı tərcümə", "terminoloji lüğət", "mədəniyyətlərarası kommunikasiya"],
+    "is_imkanlari": ["Tərcüməçi", "Beynəlxalq təşkilatlarda koordinator", "Redaktor"],
+    "ortalama_maas": {"junior": "700-1100 AZN", "senior": "3000+ AZN"}
+  },
+
+  "6e. Tərcümə (Fransız dili)": {
+    "universitetler": {
+      "ADU (Azərbaycan)": {"Dövlət": 475.0, "Ödənişli": 306.0}
+    },
+    "lazimi_bacariqlar": ["sinxron və yazılı tərcümə", "terminoloji lüğət", "mədəniyyətlərarası kommunikasiya"],
+    "is_imkanlari": ["Tərcüməçi", "Beynəlxalq təşkilatlarda koordinator", "Redaktor"],
+    "ortalama_maas": {"junior": "700-1100 AZN", "senior": "3000+ AZN"}
+  },
+
+  "6f. Tərcümə (Çin dili)": {
+    "universitetler": {
+      "ADU (Azərbaycan)": {"Dövlət": 473.5, "Ödənişli": 442.9},
+      "Xəzər Uni (İngilis)": {"Dövlət": 476.7, "Ödənişli": 257.2}
+    },
+    "lazimi_bacariqlar": ["sinxron və yazılı tərcümə", "terminoloji lüğət", "mədəniyyətlərarası kommunikasiya"],
+    "is_imkanlari": ["Tərcüməçi", "Beynəlxalq təşkilatlarda koordinator", "Redaktor"],
+    "ortalama_maas": {"junior": "700-1100 AZN", "senior": "3000+ AZN"}
+  },
+
+  "6g. Tərcümə (Ərəb dili)": {
+    "universitetler": {
+      "BDU (Azərbaycan)": {"Dövlət": null, "Ödənişli": 200.0},
+      "BAU (Azərbaycan)": {"Dövlət": null, "Ödənişli": 200.0},
+      "Xəzər Uni (İngilis)": {"Dövlət": 476.7, "Ödənişli": 257.2}
+    },
+    "lazimi_bacariqlar": ["sinxron və yazılı tərcümə", "terminoloji lüğət", "mədəniyyətlərarası kommunikasiya"],
+    "is_imkanlari": ["Tərcüməçi", "Beynəlxalq təşkilatlarda koordinator", "Redaktor"],
+    "ortalama_maas": {"junior": "700-1100 AZN", "senior": "3000+ AZN"}
+  },
+
+  "6h. Tərcümə (Fars dili)": {
+    "universitetler": {
+      "BDU (Azərbaycan)": {"Dövlət": null, "Ödənişli": 200.0},
+      "Xəzər Uni (İngilis)": {"Dövlət": 476.7, "Ödənişli": 257.2}
+    },
+    "lazimi_bacariqlar": ["sinxron və yazılı tərcümə", "terminoloji lüğət", "mədəniyyətlərarası kommunikasiya"],
+    "is_imkanlari": ["Tərcüməçi", "Beynəlxalq təşkilatlarda koordinator", "Redaktor"],
+    "ortalama_maas": {"junior": "700-1100 AZN", "senior": "3000+ AZN"}
+  },
+
+  "7. Təhsildə sosial-psixoloji xidmət (Psixologiya)": {
+    "universitetler": {
+      "BDU (Azərbaycan)": {"Dövlət": 460.1, "Ödənişli": 460.1},
+      "ADPU (Azərbaycan)": {"Dövlət": 425.2, "Ödənişli": 425.2},
+      "ADU (Azərbaycan)": {"Dövlət": 450.7, "Ödənişli": 450.7},
+      "BSU (Azərbaycan)": {"Dövlət": 422.1, "Ödənişli": 422.1},
+      "Xəzər Uni (Azərbaycan)": {"Dövlət": 404.6, "Ödənişli": 246.4},
+      "SDU (Azərbaycan)": {"Dövlət": 405.8, "Ödənişli": 376.0},
+      "GDU (Azərbaycan)": {"Dövlət": 408.9, "Ödənişli": 329.1},
+      "MDU (Azərbaycan)": {"Dövlət": 407.6, "Ödənişli": 288.8}
+    },
+    "lazimi_bacariqlar": ["dinləmə", "empatiya", "psixoloji testləşdirmə", "məsləhət vermə"],
+    "is_imkanlari": ["Məktəb psixoloqu", "Klinik psixoloq", "HR analitiki"],
+    "ortalama_maas": {"junior": "500-900 AZN", "senior": "2500+ AZN"}
+  },
+
+  "8. Sosial iş": {
+    "universitetler": {
+      "BDU (İngilis)": {"Dövlət": 527.7, "Ödənişli": 527.7},
+      "BDU (Azərbaycan)": {"Dövlət": 481.7, "Ödənişli": 481.7},
+      "UNEC (Azərbaycan)": {"Dövlət": 467.0, "Ödənişli": 467.0},
+      "ADPU (Azərbaycan)": {"Dövlət": 450.7, "Ödənişli": 450.7},
+      "ADA (İngilis)": {"Dövlət": 443.5, "Ödənişli": 285.2},
+      "ADMİU (Azərbaycan)": {"Dövlət": 443.4, "Ödənişli": 358.6},
+      "ATMU (Azərbaycan)": {"Dövlət": 431.3, "Ödənişli": 390.8},
+      "GDU (Azərbaycan)": {"Dövlət": 431.6, "Ödənişli": 311.2},
+      "LDU (Azərbaycan)": {"Dövlət": 435.6, "Ödənişli": 285.3}
+    },
+    "lazimi_bacariqlar": ["sosial analiz", "yardım etmə bacarığı", "qanunvericilik biliyi", "ünsiyyət"],
+    "is_imkanlari": ["Sosial işçi", "Reabilitasiya mütəxəssisi", "QHT meneceri"],
+    "ortalama_maas": {"junior": "500-800 AZN", "senior": "1800+ AZN"}
+  },
+
+  "9. Azərbaycan dili və ədəbiyyatı müəllimliyi": {
+    "universitetler": {
+      "BDU (Azərbaycan)": {"Dövlət": 539.1, "Ödənişli": 539.1},
+      "ADPU (Azərbaycan)": {"Dövlət": 505.5, "Ödənişli": 460.3},
+      "ADU (Azərbaycan)": {"Dövlət": 525.3, "Ödənişli": 525.3},
+      "Qarabağ Uni": {"Dövlət": 509.2, "Ödənişli": 509.2},
+      "BSU (Azərbaycan)": {"Dövlət": 510.1, "Ödənişli": 430.1},
+      "NDU (Azərbaycan)": {"Dövlət": 506.6, "Ödənişli": 405.0},
+      "GDU (Azərbaycan)": {"Dövlət": 508.8, "Ödənişli": 396.7}
+    },
+    "lazimi_bacariqlar": ["filoloji təhlil", "ədəbi tənqid", "natiqlik", "yazı qaydaları"],
+    "is_imkanlari": ["Azərbaycan dili müəllimi", "Korrektor", "Redaktor"],
+    "ortalama_maas": {"junior": "500-800 AZN", "senior": "1600+ AZN"}
+  },
+
+  "10. Jurnalistika": {
+    "universitetler": {
+      "BDU (İngilis)": {"Dövlət": 445.4, "Ödənişli": 445.4},
+      "BDU (Azərbaycan)": {"Dövlət": 386.9, "Ödənişli": 371.4},
+      "ADU (İngilis)": {"Dövlət": 388.9, "Ödənişli": 343.8},
+      "BSU (Azərbaycan)": {"Dövlət": 399.4, "Ödənişli": 335.3},
+      "NDU (Azərbaycan)": {"Dövlət": 395.0, "Ödənişli": 205.8}
+    },
+    "lazimi_bacariqlar": ["operativlik", "media etikası", "video montaj", "yaradıcı yazı"],
+    "is_imkanlari": ["Müxbir", "Xəbər aparıcısı", "SMM meneceri", "Media analitiki"],
+    "ortalama_maas": {"junior": "500-900 AZN", "senior": "2500+ AZN"}
+  },
+
+  "11. Tarix müəllimliyi": {
+    "universitetler": {
+      "BDU (Azərbaycan)": {"Dövlət": 497.2, "Ödənişli": 497.2},
+      "ADPU (Azərbaycan)": {"Dövlət": 488.7, "Ödənişli": 435.9},
+      "NDU (Azərbaycan)": {"Dövlət": 489.5, "Ödənişli": 435.8},
+      "GDU (Azərbaycan)": {"Dövlət": 488.4, "Ödənişli": 384.8},
+      "SDU (Azərbaycan)": {"Dövlət": 488.7, "Ödənişli": 402.2},
+      "LDU (Azərbaycan)": {"Dövlət": 492.5, "Ödənişli": 363.7}
+    },
+    "lazimi_bacariqlar": ["tarixi faktların analizi", "pedaqogika", "metodoloji yanaşma"],
+    "is_imkanlari": ["Tarix müəllimi", "Repetitor", "Tədqiqatçı"],
+    "ortalama_maas": {"junior": "500-800 AZN", "senior": "1500+ AZN"}
+  },
+
+  "12. Filologiya (İngilis dili)": {
+    "universitetler": {
+      "BDU (Azərbaycan)": {"Dövlət": 490.5, "Ödənişli": 490.5},
+      "BSU (Azərbaycan)": {"Dövlət": 489.4, "Ödənişli": 396.3},
+      "Xəzər Uni (İngilis)": {"Dövlət": 488.7, "Ödənişli": 258.0}
+    },
+    "lazimi_bacariqlar": ["ədəbi təhlil", "dilçilik nəzəriyyəsi", "akademik yazı"],
+    "is_imkanlari": ["Dilçi", "Ədəbi tənqidçi", "Beynəlxalq qurumlarda assistent"],
+    "ortalama_maas": {"junior": "600-1000 AZN", "senior": "2000+ AZN"}
+  },
+
+  "12b. Filologiya (Alman dili)": {
+    "universitetler": {
+      "ADU (Azərbaycan)": {"Dövlət": 488.2, "Ödənişli": 349.2}
+    },
+    "lazimi_bacariqlar": ["ədəbi təhlil", "dilçilik nəzəriyyəsi", "akademik yazı"],
+    "is_imkanlari": ["Dilçi", "Ədəbi tənqidçi", "Beynəlxalq qurumlarda assistent"],
+    "ortalama_maas": {"junior": "600-1000 AZN", "senior": "2000+ AZN"}
+  },
+
+  "13. Korreksiyaedici təlim": {
+    "universitetler": {
+      "BDU (Azərbaycan)": {"Dövlət": 417.9, "Ödənişli": 417.9},
+      "ADPU (Azərbaycan)": {"Dövlət": 416.9, "Ödənişli": 330.4},
+      "ADU (Azərbaycan)": {"Dövlət": 418.6, "Ödənişli": 372.9},
+      "BSU (Azərbaycan)": {"Dövlət": null, "Ödənişli": 336.6},
+      "SDU (Azərbaycan)": {"Dövlət": null, "Ödənişli": 325.8}
+    },
+    "lazimi_bacariqlar": ["loqopediya", "defektologiya", "inklüziv təhsil", "uşaq inkişafı"],
+    "is_imkanlari": ["Loqoped", "Defektoloq", "Xüsusi təhsil mütəxəssisi"],
+    "ortalama_maas": {"junior": "600-1100 AZN", "senior": "2500+ AZN"}
+  },
+
+  "14. Politologiya": {
+    "universitetler": {
+      "DİA (Azərbaycan)": {"Dövlət": 570.8, "Ödənişli": 570.8},
+      "BDU (Azərbaycan)": {"Dövlət": 516.8, "Ödənişli": 443.9},
+      "Xəzər Uni (İngilis)": {"Dövlət": 526.1, "Ödənişli": 200.0},
+      "SDU (Azərbaycan)": {"Dövlət": null, "Ödənişli": 322.3}
+    },
+    "lazimi_bacariqlar": ["siyasi strategiya", "beynəlxalq siyasət", "seçki sistemləri", "məntiq"],
+    "is_imkanlari": ["Politoloq", "Siyasi ekspert", "Analitika mərkəzi işçisi"],
+    "ortalama_maas": {"junior": "700-1100 AZN", "senior": "3000+ AZN"}
+  },
+
+  "15. Regionşünaslıq": {
+    "universitetler": {
+      "BDU (Amerika üzrə)": {"Dövlət": 381.5, "Ödənişli": 320.5},
+      "ADU (Amerika üzrə)": {"Dövlət": 383.4, "Ödənişli": 286.3},
+      "ADU (Çin üzrə)": {"Dövlət": 384.5, "Ödənişli": 242.7},
+      "BDU (Türkiyə üzrə)": {"Dövlət": 386.7, "Ödənişli": 297.4},
+      "BSU (Almaniya üzrə)": {"Dövlət": 399.6, "Ödənişli": 225.3}
+    },
+    "lazimi_bacariqlar": ["ölkə tarixi", "mədəniyyət", "region dili", "iqtisadi əlaqələr"],
+    "is_imkanlari": ["Region üzrə ekspert", "Xarici missiya işçisi", "Konsulluq assistenti"],
+    "ortalama_maas": {"junior": "600-1000 AZN", "senior": "2500+ AZN"}
+  },
+
+  "16. Tarix": {
+    "universitetler": {
+      "BDU (İngilis)": {"Dövlət": 539.6, "Ödənişli": 539.6},
+      "BDU (Azərbaycan)": {"Dövlət": 500.6, "Ödənişli": 439.0},
+      "Qarabağ Uni": {"Dövlət": 520.4, "Ödənişli": 520.4},
+      "NDU (Azərbaycan)": {"Dövlət": 507.2, "Ödənişli": 332.0},
+      "GDU (Azərbaycan)": {"Dövlət": 509.6, "Ödənişli": 333.5}
+    },
+    "lazimi_bacariqlar": ["arxeoloji biliklər", "tarixşünaslıq", "elmi tədqiqat metodları"],
+    "is_imkanlari": ["Tarixçi", "Muzey eksperti", "Arxiv mütəxəssisi"],
+    "ortalama_maas": {"junior": "500-800 AZN", "senior": "1500+ AZN"}
+  },
+
+  "17. Məktəbəqədər təhsil": {
+    "universitetler": {
+      "ADPU (Azərbaycan)": {"Dövlət": 387.6, "Ödənişli": 370.3},
+      "BSU (Azərbaycan)": {"Dövlət": 390.5, "Ödənişli": 361.0},
+      "ADU (İngilis)": {"Dövlət": 431.8, "Ödənişli": 431.8},
+      "Xəzər Uni (Azərbaycan)": {"Dövlət": null, "Ödənişli": 254.6},
+      "NMİ (Azərbaycan)": {"Dövlət": 394.3, "Ödənişli": 200.0}
+    },
+    "lazimi_bacariqlar": ["erkən uşaq inkişafı", "yaradıcılıq", "pedaqoji ünsiyyət"],
+    "is_imkanlari": ["Bağça müəllimi", "Erkən inkişaf üzrə metodist"],
+    "ortalama_maas": {"junior": "400-700 AZN", "senior": "1200+ AZN"}
+  },
+
+  "18. Kitabxanaçılıq və informasiya fəaliyyəti": {
+    "universitetler": {
+      "BDU (İngilis)": {"Dövlət": 382.3, "Ödənişli": 314.3},
+      "BDU (Azərbaycan)": {"Dövlət": 382.2, "Ödənişli": 281.8},
+      "ADMİU (Azərbaycan)": {"Dövlət": 396.3, "Ödənişli": 253.2}
+    },
+    "lazimi_bacariqlar": ["məlumat bazası idarəetməsi", "arxivləşdirmə", "rəqəmsal kataloqlaşdırma"],
+    "is_imkanlari": ["Kitabxanaçı", "İnformasiya resursları meneceri", "Arxivist"],
+    "ortalama_maas": {"junior": "400-600 AZN", "senior": "1200+ AZN"}
+  },
+
+  "19. Kommunikasiya və rəqəmsal media": {
+    "universitetler": {
+      "ADA (İngilis)": {"Dövlət": null, "Ödənişli": 566.3}
+    },
+    "lazimi_bacariqlar": ["rəqəmsal marketinq", "kontent yaratma", "analitika", "multimedia"],
+    "is_imkanlari": ["Media menecer", "Rəqəmsal strategiya mütəxəssisi", "PR direktoru"],
+    "ortalama_maas": {"junior": "800-1200 AZN", "senior": "3500+ AZN"}
+  },
+
+  "20. Muzey, arxiv işi və abidələrin qorunması": {
+    "universitetler": {
+      "BDU (Azərbaycan)": {"Dövlət": 376.8, "Ödənişli": 376.8},
+      "ADMİU (Azərbaycan)": {"Dövlət": 369.3, "Ödənişli": 250.5},
+      "ATMU (Azərbaycan)": {"Dövlət": 371.2, "Ödənişli": 268.0},
+      "NDU (Azərbaycan)": {"Dövlət": 376.8, "Ödənişli": 218.6}
+    },
+    "lazimi_bacariqlar": ["restavrasiya", "fond idarəetməsi", "tarixi ekspertiza"],
+    "is_imkanlari": ["Muzeyşünas", "Kurator", "Mədəniyyət eksperti"],
+    "ortalama_maas": {"junior": "400-700 AZN", "senior": "1500+ AZN"}
+  }
+}

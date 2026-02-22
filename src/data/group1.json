@@ -1,0 +1,767 @@
+{
+  "1. İnformasiya təhlükəsizliyi": {
+    "universitetler": {
+      "BANM (İngilis)": {"Dövlət": 681, "Ödənişli": 643.7},
+      "UNEC (İngilis)": {"Dövlət": 640.2, "Ödənişli": 640.2},
+      "UNEC (Azərbaycan)": {"Dövlət": 609.2, "Ödənişli": 609.2},
+      "ADNSU (İngilis)": {"Dövlət": 587.5, "Ödənişli": 587.5},
+      "ADNSU (Azərbaycan)": {"Dövlət": 523.1, "Ödənişli": 523.1},
+      "BMU (İngilis)": {"Dövlət": 564.7, "Ödənişli": 564.7},
+      "BMU (Azərbaycan)": {"Dövlət": 488.1, "Ödənişli": 488.1},
+      "AZTU (İngilis)": {"Dövlət": 560.4, "Ödənişli": 560.4},
+      "AZTU (Azərbaycan)": {"Dövlət": 515.4, "Ödənişli": 475.2},
+      "BDU (Azərbaycan)": {"Dövlət": 542.3, "Ödənişli": 542.3},
+      "SDU (Azərbaycan)": {"Dövlət": 397.5, "Ödənişli": 249.5},
+      "AMİU (İngilis)": {"Dövlət": 454.4, "Ödənişli": 454.4},
+      "AMİU (Azərbaycan)": {"Dövlət": 415.5, "Ödənişli": 415.5},
+      "NDU (İngilis)": {"Dövlət": 422.6, "Ödənişli": 422.6},
+      "Gömrük Akad.": {"Dövlət": 492.6, "Ödənişli": 492.6}
+    },
+    "lazimi_bacariqlar": ["şəbəkə təhlükəsizliyi", "kriptoqrafiya", "etik hakerlik", "risk analizi"],
+    "is_imkanlari": ["Kibertəhlükəsizlik mütəxəssisi", "Təhlükəsizlik analitiki", "Penetrasiya testçisi"],
+    "ortalama_maas": {"junior": "1000-1500 AZN", "senior": "5000+ AZN"}
+  },
+
+  "2. Kompüter elmləri": {
+    "universitetler": {
+      "ADA (İngilis)": {"Dövlət": 692.6, "Ödənişli": 641.6},
+      "BANM (İngilis)": {"Dövlət": 672.8, "Ödənişli": 623.2},
+      "UNEC (Azərbaycan)": {"Dövlət": 583.1, "Ödənişli": 583.1},
+      "DİA (Azərbaycan)": {"Dövlət": 558.9, "Ödənişli": 558.9},
+      "ADNSU (İngilis)": {"Dövlət": 567.1, "Ödənişli": 567.1},
+      "ADNSU (Azərbaycan)": {"Dövlət": 476.8, "Ödənişli": 476.8},
+      "BDU (İngilis)": {"Dövlət": 537.3, "Ödənişli": 537.3},
+      "BDU (Azərbaycan)": {"Dövlət": 427.9, "Ödənişli": 427.9},
+      "AZTU (İngilis)": {"Dövlət": 526.7, "Ödənişli": 526.7},
+      "BMU (İngilis)": {"Dövlət": 516.1, "Ödənişli": 515.8},
+      "Xəzər Uni (İngilis)": {"Dövlət": 427.2, "Ödənişli": 427.2}
+    },
+    "lazimi_bacariqlar": ["alqoritmik düşüncə", "Python/Java", "süni intellekt", "data strukturları"],
+    "is_imkanlari": ["Proqram təminatı mühəndisi", "Data scientist", "Backend developer"],
+    "ortalama_maas": {"junior": "800-1300 AZN", "senior": "4000+ AZN"}
+  },
+
+  "3. Kompüter mühəndisliyi": {
+    "universitetler": {
+      "BANM (İngilis)": {"Dövlət": 662.2, "Ödənişli": 610.1},
+      "ADA (İngilis)": {"Dövlət": 655.8, "Ödənişli": 636.7},
+      "UNEC (İngilis)": {"Dövlət": 622.5, "Ödənişli": 622.5},
+      "UNEC (Azərbaycan)": {"Dövlət": 569.4, "Ödənişli": 569.4},
+      "ADNSU (İngilis)": {"Dövlət": 544.4, "Ödənişli": 544.4},
+      "ADNSU (Azərbaycan)": {"Dövlət": 453.6, "Ödənişli": 453.6},
+      "BMU (İngilis)": {"Dövlət": 515, "Ödənişli": 515},
+      "BMU (Azərbaycan)": {"Dövlət": 406.6, "Ödənişli": 406.6},
+      "MAA (İngilis)": {"Dövlət": 414, "Ödənişli": 414},
+      "AZTU (İngilis)": {"Dövlət": 538, "Ödənişli": 503.5},
+      "AZTU (Azərbaycan)": {"Dövlət": 389.2, "Ödənişli": 389.2},
+      "Qarabağ Uni": {"Dövlət": 262.8, "Ödənişli": null}
+    },
+    "lazimi_bacariqlar": ["hardware arxitekturası", "sistem proqramlaşdırma", "şəbəkə inzibatçılığı"],
+    "is_imkanlari": ["Sistem mühəndisi", "Embedded engineer", "DevOps"],
+    "ortalama_maas": {"junior": "900-1300 AZN", "senior": "3500+ AZN"}
+  },
+
+  "4. İnformasiya texnologiyaları": {
+    "universitetler": {
+      "ADA (İngilis)": {"Dövlət": 662.7, "Ödənişli": 642.8},
+      "UNEC (İngilis)": {"Dövlət": 634.6, "Ödənişli": 634.6},
+      "UNEC (Azərbaycan)": {"Dövlət": 591.4, "Ödənişli": 591.4},
+      "ADNSU (İngilis)": {"Dövlət": 562.1, "Ödənişli": 562.1},
+      "ADNSU (Azərbaycan)": {"Dövlət": 501.9, "Ödənişli": 501.9},
+      "AZTU (İngilis)": {"Dövlət": 548.7, "Ödənişli": 548.7},
+      "AZTU (Azərbaycan)": {"Dövlət": 433.2, "Ödənişli": 433.2},
+      "Gömrük Akad.": {"Dövlət": 493.6, "Ödənişli": 493.6},
+      "BMU (İngilis)": {"Dövlət": 521.7, "Ödənişli": 521.7}
+    },
+    "lazimi_bacariqlar": ["IT idarəetmə", "bulud texnologiyaları", "verilənlər bazası"],
+    "is_imkanlari": ["IT Menecer", "Bulud memarı", "Sistem administratoru"],
+    "ortalama_maas": {"junior": "700-1100 AZN", "senior": "3000+ AZN"}
+  },
+
+  "5. Data analitikası": {
+    "universitetler": {
+      "BANM (İngilis)": {"Dövlət": 658.1, "Ödənişli": 623},
+      "ADNSU (İngilis)": {"Dövlət": 562.8, "Ödənişli": 562.8},
+      "BMU (İngilis)": {"Dövlət": 556.4, "Ödənişli": 372.9},
+      "Qarabağ Uni": {"Dövlət": 350.2, "Ödənişli": null}
+    },
+    "lazimi_bacariqlar": ["statistika", "SQL", "Big Data", "Machine Learning"],
+    "is_imkanlari": ["Data analitik", "Business Intelligence", "Data Scientist"],
+    "ortalama_maas": {"junior": "900-1400 AZN", "senior": "4500+ AZN"}
+  },
+
+  "6. Proseslərin avtomatlaşdırılması mühəndisliyi": {
+    "universitetler": {
+      "BANM (İngilis)": {"Dövlət": 643, "Ödənişli": 580.4},
+      "ADNSU (İngilis)": {"Dövlət": 450.2, "Ödənişli": 450.2},
+      "ADNSU (Azərbaycan)": {"Dövlət": 358.2, "Ödənişli": 358.2},
+      "BMU (İngilis)": {"Dövlət": 370, "Ödənişli": 370},
+      "MAA (Azərbaycan)": {"Dövlət": 367.3, "Ödənişli": 367.3},
+      "AZTU (Azərbaycan)": {"Dövlət": 347, "Ödənişli": 347}
+    },
+    "lazimi_bacariqlar": ["PLC", "SCADA", "idarəetmə sistemləri", "sensorlar"],
+    "is_imkanlari": ["Automation Engineer", "Control Systems Engineer", "Instrumentation Technician"],
+    "ortalama_maas": {"junior": "800-1200 AZN", "senior": "3500+ AZN"}
+  },
+
+  "7. Riyaziyyat müəllimliyi": {
+    "universitetler": {
+      "BDU (İngilis)": {"Dövlət": 597.5, "Ödənişli": 597.5},
+      "BDU (Azərbaycan)": {"Dövlət": 522.2, "Ödənişli": 522.2},
+      "NDU (Azərbaycan)": {"Dövlət": 504.6, "Ödənişli": 200},
+      "ADPU (İngilis)": {"Dövlət": 497.4, "Ödənişli": 497.4},
+      "ADPU (Azərbaycan)": {"Dövlət": 484.1, "Ödənişli": 417},
+      "SDU (İngilis)": {"Dövlət": 508.8, "Ödənişli": 200},
+      "LDU (Azərbaycan)": {"Dövlət": 493.6, "Ödənişli": 200}
+    },
+    "lazimi_bacariqlar": ["pedaqogika", "ali riyaziyyat", "ünsiyyət"],
+    "is_imkanlari": ["Riyaziyyat müəllimi", "Repetitor", "Akademik mütəxəssis"],
+    "ortalama_maas": {"junior": "500-800 AZN", "senior": "1500+ AZN"}
+  },
+
+  "8. Kimya mühəndisliyi": {
+    "universitetler": {
+      "BANM (İngilis)": {"Dövlət": 668, "Ödənişli": 492.9},
+      "ADNSU (İngilis)": {"Dövlət": 624.9, "Ödənişli": 624.9},
+      "ADNSU (Azərbaycan)": {"Dövlət": 424.7, "Ödənişli": 424.7},
+      "BDU (İngilis)": {"Dövlət": 517.8, "Ödənişli": 517.8},
+      "BDU (Azərbaycan)": {"Dövlət": 406.3, "Ödənişli": 406.3},
+      "BMU (İngilis)": {"Dövlət": 500.9, "Ödənişli": 337.1}
+    },
+    "lazimi_bacariqlar": ["proses dizaynı", "termodinamika", "laboratoriya analizi"],
+    "is_imkanlari": ["Proses mühəndisi", "Kimyaçı mütəxəssis", "Keyfiyyət müfəttişi"],
+    "ortalama_maas": {"junior": "800-1300 AZN", "senior": "3500+ AZN"}
+  },
+
+  "9. Neft-qaz mühəndisliyi": {
+    "universitetler": {
+      "BANM (İngilis)": {"Dövlət": 657.3, "Ödənişli": 501},
+      "ADNSU (İngilis)": {"Dövlət": 587.8, "Ödənişli": 587.8},
+      "ADNSU (Azərbaycan)": {"Dövlət": 435.8, "Ödənişli": 435.8},
+      "Xəzər Uni (İngilis)": {"Dövlət": 399.8, "Ödənişli": 200},
+      "AMİU (Azərbaycan)": {"Dövlət": 402.5, "Ödənişli": 200}
+    },
+    "lazimi_bacariqlar": ["qazma mühəndisliyi", "rezervuar analizi", "hidrodinamika"],
+    "is_imkanlari": ["Qazma mühəndisi", "Hasilat mütəxəssisi", "Lay koordinatoru"],
+    "ortalama_maas": {"junior": "1000-1800 AZN", "senior": "6000+ AZN"}
+  },
+
+  "10. Mexatronika və robototexnika mühəndisliyi": {
+    "universitetler": {
+      "ADNSU (İngilis)": {"Dövlət": 415.6, "Ödənişli": 415.6},
+      "ADNSU (Azərbaycan)": {"Dövlət": 342.6, "Ödənişli": 342.6},
+      "MAA (İngilis)": {"Dövlət": 369.3, "Ödənişli": 369.3},
+      "MAA (Azərbaycan)": {"Dövlət": 351.3, "Ödənişli": 351.3},
+      "AZTU (Azərbaycan)": {"Dövlət": 361.9, "Ödənişli": 324.8},
+      "Qərbi Kaspi (Alman)": {"Dövlət": 345.5, "Ödənişli": 200}
+    },
+    "lazimi_bacariqlar": ["robototexnika", "sensorlar", "mexaniki dizayn", "elektronika"],
+    "is_imkanlari": ["Robototexnika mühəndisi", "Mexatronika mütəxəssisi", "İstehsalat texnoloqu"],
+    "ortalama_maas": {"junior": "800-1300 AZN", "senior": "3500+ AZN"}
+  },
+
+  "11. Aerokosmik mühəndislik": {
+    "universitetler": {
+      "MAA (İngilis)": {"Dövlət": 412.2, "Ödənişli": 412.2},
+      "MAA (Azərbaycan)": {"Dövlət": 355.5, "Ödənişli": 355.5},
+      "AZTU (Azərbaycan)": {"Dövlət": 241.9, "Ödənişli": 200}
+    },
+    "lazimi_bacariqlar": ["aerodinamika", "peyk sistemləri", "CAD dizayn"],
+    "is_imkanlari": ["Aerokosmik mühəndis", "Aviasiya mühəndisi", "Peyk operatoru"],
+    "ortalama_maas": {"junior": "900-1400 AZN", "senior": "4000+ AZN"}
+  },
+
+  "12. Elektrik və elektronika mühəndisliyi": {
+    "universitetler": {
+      "ADNSU (İngilis)": {"Dövlət": 453, "Ödənişli": 453},
+      "ADNSU (Azərbaycan)": {"Dövlət": 303.1, "Ödənişli": 303.1},
+      "UNEC (Azərbaycan)": {"Dövlət": 417.8, "Ödənişli": 417.8},
+      "ADA (İngilis)": {"Dövlət": null, "Ödənişli": 400},
+      "ADDA (İngilis)": {"Dövlət": 354.6, "Ödənişli": 354.6},
+      "AZTU (Azərbaycan)": {"Dövlət": 254.4, "Ödənişli": 254.4}
+    },
+    "lazimi_bacariqlar": ["elektrik dövrələri", "güc elektronikası", "siqnalların emalı"],
+    "is_imkanlari": ["Elektrik mühəndisi", "Elektronika dizayneri", "Enerji şəbəkə memarı"],
+    "ortalama_maas": {"junior": "700-1200 AZN", "senior": "3000+ AZN"}
+  },
+
+  "13. Uçuş mühəndisliyi": {
+    "universitetler": {
+      "MAA (İngilis)": {"Dövlət": 415.5, "Ödənişli": 415.5}
+    },
+    "lazimi_bacariqlar": ["təyyarə sistemləri", "naviqasiya", "uçuş fizikası"],
+    "is_imkanlari": ["Pilot", "Uçuş mühəndisi", "Aviasiya təhlükəsizliyi eksperti"],
+    "ortalama_maas": {"junior": "2500-3500 AZN", "senior": "8000+ AZN"}
+  },
+
+  "14. Dəniz naviqasiyası mühəndisliyi": {
+    "universitetler": {
+      "ADDA (İngilis)": {"Dövlət": 468.8, "Ödənişli": 468.8},
+      "ADDA (Azərbaycan)": {"Dövlət": 385.7, "Ödənişli": 385}
+    },
+    "lazimi_bacariqlar": ["gəmi idarəetməsi", "dəniz hüququ", "astronaviqasiya"],
+    "is_imkanlari": ["Gəmi kapitanı", "Şturman", "Dəniz nəqliyyatı meneceri"],
+    "ortalama_maas": {"junior": "1800-3000 AZN", "senior": "7000+ AZN"}
+  },
+
+  "15. Logistika və nəqliyyat texnologiyaları mühəndisliyi": {
+    "universitetler": {
+      "MAA (İngilis)": {"Dövlət": 412.2, "Ödənişli": 412.2},
+      "MAA (Azərbaycan)": {"Dövlət": 351.3, "Ödənişli": 351.3},
+      "ADNSU (İngilis)": {"Dövlət": 400.4, "Ödənişli": 400.4},
+      "Qarabağ Uni": {"Dövlət": 280.8, "Ödənişli": null},
+      "AZTU (Azərbaycan)": {"Dövlət": 261.8, "Ödənişli": 261.8}
+    },
+    "lazimi_bacariqlar": ["təchizat zənciri idarəetməsi", "nəqliyyat sistemləri", "anbar loqistikası"],
+    "is_imkanlari": ["Logistika meneceri", "Ekspeditor", "Anbar rəisi"],
+    "ortalama_maas": {"junior": "600-1100 AZN", "senior": "2500+ AZN"}
+  },
+
+  "16. İnşaat mühəndisliyi": {
+    "universitetler": {
+      "AMİU (İngilis)": {"Dövlət": 411.8, "Ödənişli": 411.8},
+      "AMİU (Azərbaycan)": {"Dövlət": 348.4, "Ödənişli": 348.4},
+      "ADNSU (İngilis)": {"Dövlət": 358, "Ödənişli": 358},
+      "ADNSU (Azərbaycan)": {"Dövlət": 309.5, "Ödənişli": 309.5},
+      "Xəzər Uni (İngilis)": {"Dövlət": 315.2, "Ödənişli": 200}
+    },
+    "lazimi_bacariqlar": ["statik hesablama", "tikinti materialları", "AutoCAD/BIM"],
+    "is_imkanlari": ["İnşaat mühəndisi", "Sahə mühəndisi", "Konstruktor"],
+    "ortalama_maas": {"junior": "700-1100 AZN", "senior": "3000+ AZN"}
+  },
+
+  "17. Memarlıq": {
+    "universitetler": {
+      "AMİU (İngilis)": {"Dövlət": 484.7, "Ödənişli": 484.7},
+      "AMİU (Azərbaycan)": {"Dövlət": 328.9, "Ödənişli": 328.9},
+      "ADA (İngilis)": {"Dövlət": null, "Ödənişli": 401.4},
+      "Rəssamlıq Akad.": {"Dövlət": 295.8, "Ödənişli": 282.2},
+      "Xəzər Uni (İngilis)": {"Dövlət": 326.2, "Ödənişli": 200}
+    },
+    "lazimi_bacariqlar": ["bədii dizayn", "3D modelləşdirmə", "şəhərsalma"],
+    "is_imkanlari": ["Memar", "Dizayner", "Şəhərsalma üzrə məsləhətçi"],
+    "ortalama_maas": {"junior": "700-1300 AZN", "senior": "3500+ AZN"}
+  },
+
+  "18. Energetika mühəndisliyi": {
+    "universitetler": {
+      "ADNSU (İngilis)": {"Dövlət": 388.1, "Ödənişli": 388.1},
+      "MAA (Azərbaycan)": {"Dövlət": 310, "Ödənişli": 310},
+      "NDU (Azərbaycan)": {"Dövlət": 283.6, "Ödənişli": 200},
+      "ADAU (Azərbaycan)": {"Dövlət": 232.7, "Ödənişli": 200},
+      "ADNSU (Azərbaycan)": {"Dövlət": 237.1, "Ödənişli": 237.1}
+    },
+    "lazimi_bacariqlar": ["enerji stansiyaları", "bərpa olunan enerji", "termodinamika"],
+    "is_imkanlari": ["Enerji mühəndisi", "Stansiya rəisi", "Yaşıl enerji mütəxəssisi"],
+    "ortalama_maas": {"junior": "700-1200 AZN", "senior": "3000+ AZN"}
+  },
+
+  "19. Qida mühəndisliyi": {
+    "universitetler": {
+      "Türkiyə-Azərb. (İngilis)": {"Dövlət": 450.7, "Ödənişli": null},
+      "UNEC (Azərbaycan)": {"Dövlət": 388.6, "Ödənişli": 388.6},
+      "ADNSU (İngilis)": {"Dövlət": 371.6, "Ödənişli": 371.6},
+      "BDU (Azərbaycan)": {"Dövlət": 355.1, "Ödənişli": 355.1},
+      "ADAU (Azərbaycan)": {"Dövlət": 334.2, "Ödənişli": 200}
+    },
+    "lazimi_bacariqlar": ["qida texnologiyası", "mikrobiologiya", "sanitariya normaları"],
+    "is_imkanlari": ["Qida texnoloqu", "Keyfiyyət müfəttişi", "İstehsalat meneceri"],
+    "ortalama_maas": {"junior": "600-1000 AZN", "senior": "2500+ AZN"}
+  },
+
+  "20. Fizika müəllimliyi": {
+    "universitetler": {
+      "BDU (İngilis)": {"Dövlət": 407.6, "Ödənişli": 407.6},
+      "BDU (Azərbaycan)": {"Dövlət": 365.4, "Ödənişli": 348.1},
+      "SDU (Azərbaycan)": {"Dövlət": 390, "Ödənişli": 200},
+      "Xəzər Uni": {"Dövlət": 373.6, "Ödənişli": 200},
+      "NDU (Azərbaycan)": {"Dövlət": 371.5, "Ödənişli": 200},
+      "ADPU (Azərbaycan)": {"Dövlət": 366.1, "Ödənişli": 279.8}
+    },
+    "lazimi_bacariqlar": ["fiziki təcrübələr", "pedaqoji metodlar", "analitik düşüncə"],
+    "is_imkanlari": ["Fizika müəllimi", "Laborant", "Təhsil üzrə mütəxəssis"],
+    "ortalama_maas": {"junior": "500-800 AZN", "senior": "1600+ AZN"}
+  },
+
+  "21. İnformatika müəllimliyi": {
+    "universitetler": {
+      "ADPU (İngilis)": {"Dövlət": 313.5, "Ödənişli": 313.5},
+      "BDU (Azərbaycan)": {"Dövlət": 325.6, "Ödənişli": 325.6},
+      "GDU (Azərbaycan)": {"Dövlət": 312.3, "Ödənişli": 200},
+      "ADPU (Azərbaycan)": {"Dövlət": 307.6, "Ödənişli": 307.3}
+    },
+    "lazimi_bacariqlar": ["rəqəmsal savadlılıq", "kodlaşdırma əsasları", "STEM"],
+    "is_imkanlari": ["İnformatika müəllimi", "STEM mütəxəssisi", "Rəqəmsal təlimçi"],
+    "ortalama_maas": {"junior": "500-900 AZN", "senior": "1800+ AZN"}
+  },
+
+  "22. Sənaye mühəndisliyi": {
+    "universitetler": {
+      "Türkiyə-Azərb. (İngilis)": {"Dövlət": 508.8, "Ödənişli": null},
+      "ADNSU (İngilis)": {"Dövlət": 474.4, "Ödənişli": 474.4},
+      "UNEC (Azərbaycan)": {"Dövlət": 337.6, "Ödənişli": 337.6},
+      "BMU (İngilis)": {"Dövlət": 308.3, "Ödənişli": 200},
+      "AZTU (Azərbaycan)": {"Dövlət": 293.6, "Ödənişli": 200}
+    },
+    "lazimi_bacariqlar": ["istehsal planlaşdırma", "optimallaşdırma", "təchizat zənciri"],
+    "is_imkanlari": ["Sənaye mühəndisi", "Əməliyyat meneceri", "Planlaşdırma eksperti"],
+    "ortalama_maas": {"junior": "800-1200 AZN", "senior": "3200+ AZN"}
+  },
+
+  "23. Mexanika mühəndisliyi": {
+    "universitetler": {
+      "ADNSU (İngilis)": {"Dövlət": 315.9, "Ödənişli": 315.9},
+      "Xəzər Uni (İngilis)": {"Dövlət": 295.6, "Ödənişli": 200},
+      "MAA (Azərbaycan)": {"Dövlət": 291.6, "Ödənişli": 291.6},
+      "BMU (İngilis)": {"Dövlət": 252.3, "Ödənişli": 200},
+      "AZTU (Azərbaycan)": {"Dövlət": 231.5, "Ödənişli": 200}
+    },
+    "lazimi_bacariqlar": ["materialşünaslıq", "maşın hissələri", "termodinamika"],
+    "is_imkanlari": ["Mexanik mühəndis", "Təmir üzrə mütəxəssis", "Dizayn mühəndisi"],
+    "ortalama_maas": {"junior": "700-1100 AZN", "senior": "2800+ AZN"}
+  },
+
+  "24. Ekologiya mühəndisliyi": {
+    "universitetler": {
+      "GDU (Azərbaycan)": {"Dövlət": 320.6, "Ödənişli": 213.1},
+      "UNEC (Azərbaycan)": {"Dövlət": 298.4, "Ödənişli": 295.9},
+      "ADNSU (İngilis)": {"Dövlət": 291.6, "Ödənişli": 289.1},
+      "MAA (Azərbaycan)": {"Dövlət": 282.7, "Ödənişli": 277.8},
+      "BDU (Azərbaycan)": {"Dövlət": 266.5, "Ödənişli": 263.4},
+      "AZTU (Azərbaycan)": {"Dövlət": 250, "Ödənişli": 246}
+    },
+    "lazimi_bacariqlar": ["ətraf mühit standartları", "HSE", "tullantıların idarə edilməsi"],
+    "is_imkanlari": ["Ekoloq mühəndis", "HSE mütəxəssisi", "Ekoloji audit"],
+    "ortalama_maas": {"junior": "600-900 AZN", "senior": "2200+ AZN"}
+  },
+
+  "25. Cihaz mühəndisliyi": {
+    "universitetler": {
+      "MAA (İngilis)": {"Dövlət": 321.3, "Ödənişli": 321.3},
+      "MAA (Azərbaycan)": {"Dövlət": 316.2, "Ödənişli": 316.2},
+      "ADNSU (İngilis)": {"Dövlət": 302.8, "Ödənişli": 302.8},
+      "AZTU (Azərbaycan)": {"Dövlət": 223.6, "Ödənişli": 200}
+    },
+    "lazimi_bacariqlar": ["ölçmə cihazları", "kalibrləmə", "elektronika"],
+    "is_imkanlari": ["Cihaz mühəndisi", "Texniki servis mütəxəssisi", "NÖC üzrə texnik"],
+    "ortalama_maas": {"junior": "600-1000 AZN", "senior": "2400+ AZN"}
+  },
+
+  "26. Materiallar mühəndisliyi": {
+    "universitetler": {
+      "AZTU (Azərbaycan)": {"Dövlət": 280.8, "Ödənişli": 200},
+      "UNEC (Azərbaycan)": {"Dövlət": 232.4, "Ödənişli": 200},
+      "MAA (Azərbaycan)": {"Dövlət": 201, "Ödənişli": 200}
+    },
+    "lazimi_bacariqlar": ["material analizi", "metallurgiya", "keyfiyyət testi"],
+    "is_imkanlari": ["Materiallar mühəndisi", "Keyfiyyət nəzarətçisi", "Laborant"],
+    "ortalama_maas": {"junior": "600-900 AZN", "senior": "2200+ AZN"}
+  },
+
+  "27. Geologiya və geofizika mühəndisliyi": {
+    "universitetler": {
+      "BDU (İngilis)": {"Dövlət": 266.1, "Ödənişli": 200},
+      "ADNSU (İngilis)": {"Dövlət": 254.3, "Ödənişli": 200},
+      "ADNSU (Azərbaycan)": {"Dövlət": 231.5, "Ödənişli": 200},
+      "BDU (Azərbaycan)": {"Dövlət": 206, "Ödənişli": 200}
+    },
+    "lazimi_bacariqlar": ["seysmik analiz", "yer təkinin öyrənilməsi", "geodeziya"],
+    "is_imkanlari": ["Geoloq", "Geofizik", "Kəşfiyyatçı mühəndis"],
+    "ortalama_maas": {"junior": "800-1200 AZN", "senior": "3200+ AZN"}
+  },
+
+  "28. Şəhərsalma": {
+    "universitetler": {
+      "ADA (İngilis)": {"Dövlət": null, "Ödənişli": 400},
+      "AMİU (Azərbaycan)": {"Dövlət": 252.3, "Ödənişli": 252.3},
+      "BMU (Azərbaycan)": {"Dövlət": 250.2, "Ödənişli": 200}
+    },
+    "lazimi_bacariqlar": ["ərazi planlaşdırılması", "landşaft dizaynı", "kadastr"],
+    "is_imkanlari": ["Şəhərsalma mütəxəssisi", "Layihəçi", "Şəhər planlaşdırma mühəndisi"],
+    "ortalama_maas": {"junior": "700-1100 AZN", "senior": "2800+ AZN"}
+  },
+
+  "29. Yerquruluşu və daşınmaz əmlakın kadastrı": {
+    "universitetler": {
+      "BDU (Azərbaycan)": {"Dövlət": 295.2, "Ödənişli": 295.2},
+      "AMİU (Azərbaycan)": {"Dövlət": 275.8, "Ödənişli": 275.8},
+      "ADAU (Azərbaycan)": {"Dövlət": 250.7, "Ödənişli": null},
+      "NDU (Azərbaycan)": {"Dövlət": 249.6, "Ödənişli": 191.1},
+      "Kooperasiya Uni": {"Dövlət": 250.4, "Ödənişli": 247.2}
+    },
+    "lazimi_bacariqlar": ["GPS ölçmələri", "əmlak hüququ", "torpaq uçotu"],
+    "is_imkanlari": ["Torpaq ölçən", "Qiymətləndirici", "Kadastr mütəxəssisi"],
+    "ortalama_maas": {"junior": "500-900 AZN", "senior": "2200+ AZN"}
+  },
+
+  "30. Mədən mühəndisliyi": {
+    "universitetler": {
+      "BDU (Azərbaycan)": {"Dövlət": 230, "Ödənişli": 200},
+      "ADNSU (Azərbaycan)": {"Dövlət": 204.8, "Ödənişli": 204.8},
+      "AZTU (Azərbaycan)": {"Dövlət": null, "Ödənişli": 200}
+    },
+    "lazimi_bacariqlar": ["partlayış işləri", "yeraltı resurslar", "texniki təhlükəsizlik"],
+    "is_imkanlari": ["Mədən mühəndisi", "Sahə rəisi", "Karyer meneceri"],
+    "ortalama_maas": {"junior": "800-1300 AZN", "senior": "3000+ AZN"}
+  },
+
+  "31. Aqromühəndislik": {
+    "universitetler": {
+      "ADAU (Azərbaycan)": {"Dövlət": 191.8, "Ödənişli": null},
+      "ADAU (Türk)": {"Dövlət": 199.8, "Ödənişli": null},
+      "LDU (Azərbaycan)": {"Dövlət": 200.6, "Ödənişli": null}
+    },
+    "lazimi_bacariqlar": ["kənd təsərrüfatı maşınları", "mexanizasiya", "suvarma"],
+    "is_imkanlari": ["Aqromühəndis", "Fermer təsərrüfatı texniki", "Servis mühəndisi"],
+    "ortalama_maas": {"junior": "500-800 AZN", "senior": "2000+ AZN"}
+  },
+
+  "32. Aqronomluq": {
+    "universitetler": {
+      "ADAU (İngilis)": {"Dövlət": 217.7, "Ödənişli": null},
+      "ADAU (Türk)": {"Dövlət": 197.1, "Ödənişli": null},
+      "ADAU (Azərbaycan)": {"Dövlət": 188.4, "Ödənişli": null},
+      "LDU (Azərbaycan)": {"Dövlət": 184.7, "Ödənişli": null}
+    },
+    "lazimi_bacariqlar": ["bitkiçilik", "torpaq münbitliyi", "pestisidlər"],
+    "is_imkanlari": ["Aqronom", "Təsərrüfat rəhbəri", "Bitki mühafizəsi eksperti"],
+    "ortalama_maas": {"junior": "500-900 AZN", "senior": "2200+ AZN"}
+  },
+
+  "33. Torpaqşünaslıq və aqrokimya": {
+    "universitetler": {
+      "BDU (Azərbaycan)": {"Dövlət": 270.5, "Ödənişli": 270.5},
+      "Kooperasiya Uni": {"Dövlət": 236.1, "Ödənişli": 236.1},
+      "ADAU (İngilis)": {"Dövlət": 204.1, "Ödənişli": null},
+      "ADAU (Türk)": {"Dövlət": 190.4, "Ödənişli": null},
+      "ADAU (Azərbaycan)": {"Dövlət": 200.9, "Ödənişli": null},
+      "NDU (Azərbaycan)": {"Dövlət": 202.3, "Ödənişli": null}
+    },
+    "lazimi_bacariqlar": ["torpaq tərkibi", "gübrələmə", "laboratoriya analizi"],
+    "is_imkanlari": ["Torpaqşünas", "Aqrokimyaçı", "Torpaq analitiki"],
+    "ortalama_maas": {"junior": "500-800 AZN", "senior": "1800+ AZN"}
+  },
+
+  "34. Meşəçilik": {
+    "universitetler": {
+      "Qərbi Kaspi (Azərbaycan)": {"Dövlət": 223, "Ödənişli": 222.3},
+      "ADAU (Azərbaycan)": {"Dövlət": 167.5, "Ödənişli": null},
+      "LDU (Azərbaycan)": {"Dövlət": 159.4, "Ödənişli": null}
+    },
+    "lazimi_bacariqlar": ["meşə bərpası", "ekosistemlərin qorunması", "botanika"],
+    "is_imkanlari": ["Meşə təsərrüfatı mütəxəssisi", "Ekoloq", "Dendroloq"],
+    "ortalama_maas": {"junior": "400-700 AZN", "senior": "1500+ AZN"}
+  },
+
+  "35. Şərabçılıq": {
+    "universitetler": {
+      "BMU (Azərbaycan)": {"Dövlət": 224.3, "Ödənişli": 224.2},
+      "Kooperasiya Uni": {"Dövlət": 207.5, "Ödənişli": 207.5},
+      "ATU (Gəncə)": {"Dövlət": 197.8, "Ödənişli": 150.4},
+      "ATU (İngilis)": {"Dövlət": 189.4, "Ödənişli": 150},
+      "ADAU (Azərbaycan)": {"Dövlət": 175, "Ödənişli": null},
+      "LDU (Azərbaycan)": {"Dövlət": 174.7, "Ödənişli": null}
+    },
+    "lazimi_bacariqlar": ["fermentasiya", "üzüm emalı", "dad analizi"],
+    "is_imkanlari": ["Şərab texnoloqu", "İstehsalat mütəxəssisi", "Somelye"],
+    "ortalama_maas": {"junior": "500-900 AZN", "senior": "2000+ AZN"}
+  },
+
+  "36. Maşın mühəndisliyi": {
+    "universitetler": {
+      "ADAU (Azərbaycan)": {"Dövlət": 382.1, "Ödənişli": 200},
+      "UNEC (Azərbaycan)": {"Dövlət": 238.5, "Ödənişli": 200},
+      "AZTU (Azərbaycan)": {"Dövlət": 224, "Ödənişli": 200},
+      "AMİU (Azərbaycan)": {"Dövlət": 247.4, "Ödənişli": 200},
+      "ADNSU (Azərbaycan)": {"Dövlət": 200.3, "Ödənişli": 200}
+    },
+    "lazimi_bacariqlar": ["CAD", "mexanika", "materialşünaslıq"],
+    "is_imkanlari": ["Maşınqayırma mühəndisi", "İstehsalat mütəxəssisi"],
+    "ortalama_maas": {"junior": "700-1100 AZN", "senior": "2500+ AZN"}
+  },
+
+  "37. Kommunikasiya sistemləri mühəndisliyi": {
+    "universitetler": {
+      "UNEC (Azərbaycan)": {"Dövlət": 379.7, "Ödənişli": 379.7},
+      "AMİU (İngilis)": {"Dövlət": 257.5, "Ödənişli": 200},
+      "AMİU (Azərbaycan)": {"Dövlət": 247.2, "Ödənişli": 200},
+      "BMU (Azərbaycan)": {"Dövlət": 244.4, "Ödənişli": 200}
+    },
+    "lazimi_bacariqlar": ["rabitə şəbəkələri", "siqnal emalı", "peyk rabitəsi"],
+    "is_imkanlari": ["Telekommunikasiya mühəndisi", "Şəbəkə mütəxəssisi"],
+    "ortalama_maas": {"junior": "700-1100 AZN", "senior": "2600+ AZN"}
+  },
+
+  "38. Nəqliyyat mühəndisliyi": {
+    "universitetler": {
+      "NDU (Azərbaycan)": {"Dövlət": 242.7, "Ödənişli": 200},
+      "BMU (Azərbaycan)": {"Dövlət": 233.9, "Ödənişli": 200},
+      "AZTU (Azərbaycan)": {"Dövlət": 231.3, "Ödənişli": 200},
+      "AMİU (Azərbaycan)": {"Dövlət": 213.7, "Ödənişli": 200}
+    },
+    "lazimi_bacariqlar": ["nəqliyyat planlaşdırılması", "yol hərəkəti təşkili", "loqistika"],
+    "is_imkanlari": ["Nəqliyyat mühəndisi", "Yol hərəkəti eksperti"],
+    "ortalama_maas": {"junior": "600-1000 AZN", "senior": "2200+ AZN"}
+  },
+
+  "39. Fizika (Elmi)": {
+    "universitetler": {
+      "BDU (İngilis)": {"Dövlət": 337.5, "Ödənişli": 337.5},
+      "BDU (Azərbaycan)": {"Dövlət": 310.7, "Ödənişli": 310.7},
+      "SDU (Azərbaycan)": {"Dövlət": 272.5, "Ödənişli": 250},
+      "BMU (İngilis)": {"Dövlət": 260.4, "Ödənişli": 260.4},
+      "NDU (Azərbaycan)": {"Dövlət": 254.1, "Ödənişli": 254.1}
+    },
+    "lazimi_bacariqlar": ["elmi tədqiqat", "analitik düşüncə", "fiziki modelləşdirmə"],
+    "is_imkanlari": ["Tədqiqatçı", "Laborant", "Elmi işçi"],
+    "ortalama_maas": {"junior": "500-800 AZN", "senior": "1500+ AZN"}
+  },
+
+  "40. Riyaziyyat (Elmi)": {
+    "universitetler": {
+      "BDU (İngilis)": {"Dövlət": 515, "Ödənişli": 515},
+      "BDU (Azərbaycan)": {"Dövlət": 402.8, "Ödənişli": 402.8},
+      "ADA (İngilis)": {"Dövlət": 640.8, "Ödənişli": 601.4},
+      "NDU (Azərbaycan)": {"Dövlət": 348.3, "Ödənişli": 250},
+      "SDU (Azərbaycan)": {"Dövlət": 346.6, "Ödənişli": 250},
+      "BMU (İngilis)": {"Dövlət": 347.3, "Ödənişli": 347.3}
+    },
+    "lazimi_bacariqlar": ["riyazi analiz", "məntiq", "alqoritmlər"],
+    "is_imkanlari": ["Riyaziyyatçı", "Analitik", "Kriptoqraf"],
+    "ortalama_maas": {"junior": "600-1000 AZN", "senior": "2000+ AZN"}
+  },
+
+  "41. Geodeziya və geomatika mühəndisliyi": {
+    "universitetler": {
+      "AMİU (Azərbaycan)": {"Dövlət": 260.2, "Ödənişli": 200},
+      "BDU (Azərbaycan)": {"Dövlət": 220, "Ödənişli": 200}
+    },
+    "lazimi_bacariqlar": ["xəritəçəkmə", "GPS", "GIS", "ölçmə"],
+    "is_imkanlari": ["Geodeziya mühəndisi", "Topoqraf", "GIS mütəxəssisi"],
+    "ortalama_maas": {"junior": "600-1000 AZN", "senior": "2200+ AZN"}
+  },
+
+  "42. Metallurgiya mühəndisliyi": {
+    "universitetler": {
+      "AZTU (Azərbaycan)": {"Dövlət": 264.3, "Ödənişli": 200},
+      "ATU (Gəncə)": {"Dövlət": null, "Ödənişli": 200}
+    },
+    "lazimi_bacariqlar": ["metal analizi", "əritmə texnologiyası", "kimyəvi xassələr"],
+    "is_imkanlari": ["Metallurq", "Keyfiyyət nəzarətçisi"],
+    "ortalama_maas": {"junior": "700-1100 AZN", "senior": "2500+ AZN"}
+  },
+
+  "43. Radiotexnika və telekommunikasiya mühəndisliyi": {
+    "universitetler": {
+      "MAA (Azərbaycan)": {"Dövlət": 292.2, "Ödənişli": 292.2},
+      "ATU (Gəncə)": {"Dövlət": 269.7, "Ödənişli": 200},
+      "ADNSU (İngilis)": {"Dövlət": 263.1, "Ödənişli": 263.1},
+      "ADNSU (Azərbaycan)": {"Dövlət": 224.2, "Ödənişli": 200},
+      "AZTU (İngilis)": {"Dövlət": 262, "Ödənişli": 200},
+      "AZTU (Azərbaycan)": {"Dövlət": 229.4, "Ödənişli": 200}
+    },
+    "lazimi_bacariqlar": ["radio siqnallar", "şəbəkə memarlığı", "elektronika"],
+    "is_imkanlari": ["Telekom mühəndisi", "Şəbəkə administratoru"],
+    "ortalama_maas": {"junior": "700-1200 AZN", "senior": "2800+ AZN"}
+  },
+
+  "44. Texnologiya müəllimliyi": {
+    "universitetler": {
+      "NDU (Azərbaycan)": {"Dövlət": 294.9, "Ödənişli": 179.3},
+      "MDU (Azərbaycan)": {"Dövlət": 243.8, "Ödənişli": 201.3},
+      "ADPU (Azərbaycan)": {"Dövlət": 231.6, "Ödənişli": 230.5},
+      "LDU (Azərbaycan)": {"Dövlət": 275.4, "Ödənişli": 190.5}
+    },
+    "lazimi_bacariqlar": ["sənətkarlıq", "texniki dizayn", "pedaqogika"],
+    "is_imkanlari": ["Texnologiya müəllimi", "Dərnək rəhbəri"],
+    "ortalama_maas": {"junior": "400-700 AZN", "senior": "1200+ AZN"}
+  },
+
+  "45. Həyat fəaliyyətinin təhlükəsizliyi mühəndisliyi": {
+    "universitetler": {
+      "ADAU (Azərbaycan)": {"Dövlət": 242.5, "Ödənişli": 200},
+      "ADNSU (Azərbaycan)": {"Dövlət": 237, "Ödənişli": 200},
+      "AZTU (Azərbaycan)": {"Dövlət": 219.9, "Ödənişli": 200},
+      "AMİU (Azərbaycan)": {"Dövlət": 213.7, "Ödənişli": 200},
+      "MDU (Azərbaycan)": {"Dövlət": 297.7, "Ödənişli": 200}
+    },
+    "lazimi_bacariqlar": ["əmək təhlükəsizliyi", "HSE qaydaları", "risk qiymətləndirilməsi"],
+    "is_imkanlari": ["HSE mütəxəssisi", "Təhlükəsizlik mühəndisi"],
+    "ortalama_maas": {"junior": "700-1100 AZN", "senior": "2500+ AZN"}
+  },
+
+  "46. Meliorasiya mühəndisliyi": {
+    "universitetler": {
+      "NDU (Azərbaycan)": {"Dövlət": 282.9, "Ödənişli": 183.4},
+      "AMİU (Azərbaycan)": {"Dövlət": 238.6, "Ödənişli": 230.2},
+      "ADAU (Azərbaycan)": {"Dövlət": 210.2, "Ödənişli": null},
+      "BDU (Azərbaycan)": {"Dövlət": null, "Ödənişli": 245.3}
+    },
+    "lazimi_bacariqlar": ["suvarma sistemləri", "hidrotexnika", "torpaq meliorasiyası"],
+    "is_imkanlari": ["Meliorasiya mühəndisi", "Hidrotexnik"],
+    "ortalama_maas": {"junior": "600-900 AZN", "senior": "2000+ AZN"}
+  },
+
+  "47. Nəqliyyat tikintisi mühəndisliyi": {
+    "universitetler": {
+      "BMU (Azərbaycan)": {"Dövlət": 254.7, "Ödənişli": 200},
+      "AMİU (Azərbaycan)": {"Dövlət": 230.5, "Ödənişli": 200}
+    },
+    "lazimi_bacariqlar": ["yol tikintisi", "körpü dizaynı", "tikinti mühəndisliyi"],
+    "is_imkanlari": ["Yol mühəndisi", "Tikinti meneceri"],
+    "ortalama_maas": {"junior": "700-1100 AZN", "senior": "2800+ AZN"}
+  },
+
+  "48. Zoomühəndislik və Heyvandarlıq": {
+    "universitetler": {
+      "ADA (İngilis)": {"Dövlət": null, "Ödənişli": 300},
+      "ADAU (Azərbaycan)": {"Dövlət": 170.2, "Ödənişli": null},
+      "LDU (Azərbaycan)": {"Dövlət": 174.7, "Ödənişli": null}
+    },
+    "lazimi_bacariqlar": ["heyvandarlıq", "genetika", "qidalanma analizi"],
+    "is_imkanlari": ["Zootexnik", "Fermer təsərrüfatı rəhbəri"],
+    "ortalama_maas": {"junior": "500-800 AZN", "senior": "2000+ AZN"}
+  },
+
+  "49. Mühəndislik fizikası": {
+    "universitetler": {
+      "BDU (Azərbaycan)": {"Dövlət": 263.9, "Ödənişli": 263.9},
+      "MAA (Azərbaycan)": {"Dövlət": 258.9, "Ödənişli": 258.9},
+      "ADNSU (Azərbaycan)": {"Dövlət": 220.1, "Ödənişli": 200}
+    },
+    "lazimi_bacariqlar": ["tətbiqi fizika", "rizyazi modelləşdirmə", "texnoloji tədqiqat"],
+    "is_imkanlari": ["Fizik-mühəndis", "Tədqiqatçı"],
+    "ortalama_maas": {"junior": "700-1100 AZN", "senior": "2400+ AZN"}
+  },
+
+  "50. Mexanika (Elmi)": {
+    "universitetler": {
+      "BDU (Azərbaycan)": {"Dövlət": 233.9, "Ödənişli": 200}
+    },
+    "lazimi_bacariqlar": ["nəzəri mexanika", "dinamika", "statika"],
+    "is_imkanlari": ["Elmi işçi", "Mexanika mütəxəssisi"],
+    "ortalama_maas": {"junior": "500-800 AZN", "senior": "1500+ AZN"}
+  },
+
+  "51. Gəmi energetik qurğularının istismarı": {
+    "universitetler": {
+      "ADDA (İngilis)": {"Dövlət": 354.6, "Ödənişli": 354.6},
+      "ADDA (Azərbaycan)": {"Dövlət": 318.4, "Ödənişli": 200}
+    },
+    "lazimi_bacariqlar": ["gəmi mühərrikləri", "dəniz texnikası", "enerji sistemləri"],
+    "is_imkanlari": ["Gəmi mühəndisi", "Texniki xidmət mütəxəssisi"],
+    "ortalama_maas": {"junior": "1500-2500 AZN", "senior": "6000+ AZN"}
+  },
+
+  "52. Sistemlər mühəndisliyi": {
+    "universitetler": {
+      "AZTU (Azərbaycan)": {"Dövlət": 365.1, "Ödənişli": null}
+    },
+    "lazimi_bacariqlar": ["sistem analizi", "mürəkkəb arxitektura", "layihə idarəetməsi"],
+    "is_imkanlari": ["Systems Engineer", "Sistem analitiki"],
+    "ortalama_maas": {"junior": "900-1400 AZN", "senior": "3500+ AZN"}
+  },
+
+  "53. Aviasiya təhlükəsizliyi mühəndisliyi": {
+    "universitetler": {
+      "MAA (İngilis)": {"Dövlət": 389.1, "Ödənişli": 389.1},
+      "MAA (Azərbaycan)": {"Dövlət": 352.9, "Ödənişli": 351}
+    },
+    "lazimi_bacariqlar": ["aviasiya protokolları", "təhlükəsizlik analizi", "risk idarəetməsi"],
+    "is_imkanlari": ["Aviasiya təhlükəsizlik mütəxəssisi"],
+    "ortalama_maas": {"junior": "800-1200 AZN", "senior": "2800+ AZN"}
+  },
+
+  "54. Hava nəqliyyatının hərəkətinin təşkili": {
+    "universitetler": {
+      "MAA (İngilis)": {"Dövlət": 358.4, "Ödənişli": 358.4}
+    },
+    "lazimi_bacariqlar": ["hava hərəkəti nəzarəti", "radionaviqasiya", "dispetçer bacarığı"],
+    "is_imkanlari": ["Hava dispetçeri (ATC)"],
+    "ortalama_maas": {"junior": "1000-1500 AZN", "senior": "4000+ AZN"}
+  },
+
+  "55. Silah sistemləri mühəndisliyi": {
+    "universitetler": {
+      "AZTU (Azərbaycan)": {"Dövlət": 211.4, "Ödənişli": null}
+    },
+    "lazimi_bacariqlar": ["hərbi texnika", "ballistika", "mexatronika"],
+    "is_imkanlari": ["Silah mühəndisi", "Hərbi texnoloq"],
+    "ortalama_maas": {"junior": "800-1200 AZN", "senior": "2500+ AZN"}
+  },
+
+  "56. Gəmiqayırma və gəmi təmiri": {
+    "universitetler": {
+      "ADDA (Azərbaycan)": {"Dövlət": 257.9, "Ödənişli": 200}
+    },
+    "lazimi_bacariqlar": ["gəmi dizaynı", "hidromexanika", "qaynaq və təmir"],
+    "is_imkanlari": ["Gəmiqayırma mühəndisi", "Təmir mütəxəssisi"],
+    "ortalama_maas": {"junior": "800-1300 AZN", "senior": "3000+ AZN"}
+  },
+
+  "57. Balıqçılıq": {
+    "universitetler": {
+      "ADAU (Azərbaycan)": {"Dövlət": 160.7, "Ödənişli": null}
+    },
+    "lazimi_bacariqlar": ["akvakultura", "balıq biologiyası", "ekologiya"],
+    "is_imkanlari": ["Balıqçılıq mütəxəssisi", "Kollektor"],
+    "ortalama_maas": {"junior": "400-700 AZN", "senior": "1500+ AZN"}
+  },
+
+  "58. Xüsusi rabitə vasitələri mühəndisliyi": {
+    "universitetler": {
+      "AZTU (Azərbaycan)": {"Dövlət": 214.1, "Ödənişli": null}
+    },
+    "lazimi_bacariqlar": ["gizli rabitə", "siqnal şifrələmə", "elektron müdafiə"],
+    "is_imkanlari": ["Rabitə mütəxəssisi", "Təhlükəsizlik mühəndisi"],
+    "ortalama_maas": {"junior": "800-1300 AZN", "senior": "3000+ AZN"}
+  },
+
+  "59. Geologiya (Elmi)": {
+    "universitetler": {
+      "ADNSU (Azərbaycan)": {"Dövlət": 216.9, "Ödənişli": 200},
+      "BDU (Azərbaycan)": {"Dövlət": 213.4, "Ödənişli": 200}
+    },
+    "lazimi_bacariqlar": ["mineralogiya", "paleontologiya", "tədqiqat"],
+    "is_imkanlari": ["Geoloq", "Elmi tədqiqatçı"],
+    "ortalama_maas": {"junior": "700-1100 AZN", "senior": "2500+ AZN"}
+  },
+
+  "60. Riyaziyyat və informatika müəllimliyi": {
+    "universitetler": {
+      "ADPU (Azərbaycan)": {"Dövlət": 401.8, "Ödənişli": 401.8},
+      "BDU Qazax (Azərbaycan)": {"Dövlət": 275.8, "Ödənişli": 200},
+      "ADPU Şamaxı (Azərbaycan)": {"Dövlət": 256.2, "Ödənişli": 200}
+    },
+    "lazimi_bacariqlar": ["iki fənn metodikası", "rəqəmsal savadlılıq", "ali riyaziyyat"],
+    "is_imkanlari": ["Müəllim", "Təhsil analitiki"],
+    "ortalama_maas": {"junior": "500-900 AZN", "senior": "1600+ AZN"}
+  },
+
+  "61. Kənd təsərrüfatı texnologiyaları": {
+    "universitetler": {
+      "ADA (İngilis)": {"Dövlət": null, "Ödənişli": 300}
+    },
+    "lazimi_bacariqlar": ["aqrotexnologiya", "bitki analizi", "istehsalın idarə edilməsi"],
+    "is_imkanlari": ["Aqrotexnoloq", "Təsərrüfat meneceri"],
+    "ortalama_maas": {"junior": "600-1000 AZN", "senior": "2200+ AZN"}
+  },
+
+  "62. Qida texnologiyaları": {
+    "universitetler": {
+      "ADA (İngilis)": {"Dövlət": null, "Ödənişli": 400}
+    },
+    "lazimi_bacariqlar": ["qida kimyası", "istehsalat avadanlıqları", "HACCP"],
+    "is_imkanlari": ["Qida mütəxəssisi", "Texnoloq"],
+    "ortalama_maas": {"junior": "600-1000 AZN", "senior": "2200+ AZN"}
+  },
+
+  "63. Geomatika mühəndisliyi": {
+    "universitetler": {
+      "BDU (Azərbaycan)": {"Dövlət": 220, "Ödənişli": 200}
+    },
+    "lazimi_bacariqlar": ["kosmik məlumatlar", "GIS", "toyoqrafiya"],
+    "is_imkanlari": ["Geomatika mühəndisi", "GIS analitiki"],
+    "ortalama_maas": {"junior": "600-1000 AZN", "senior": "2500+ AZN"}
+  }
+}

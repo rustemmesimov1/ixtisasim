@@ -1,0 +1,218 @@
+{
+  "1. İqtisadiyyat": {
+    "universitetler": {
+      "UNEC (İngilis)": {"Dövlət": 624.3, "Ödənişli": 624.3},
+      "ADA (İngilis)": {"Dövlət": null, "Ödənişli": 633.0},
+      "DİA (Azərbaycan)": {"Dövlət": 522.2, "Ödənişli": 522.2},
+      "Qarabağ Uni": {"Dövlət": 441.8, "Ödənişli": 441.8},
+      "Gömrük Akad.": {"Dövlət": 443.6, "Ödənişli": 443.6},
+      "UNEC (Azərbaycan)": {"Dövlət": 440.5, "Ödənişli": 440.5},
+      "ADNSU (İngilis)": {"Dövlət": 433.5, "Ödənişli": 433.5},
+      "BDU (İngilis)": {"Dövlət": 429.5, "Ödənişli": 429.5},
+      "BDU (Azərbaycan)": {"Dövlət": 407.4, "Ödənişli": 393.7},
+      "ADNSU (Azərbaycan)": {"Dövlət": 408.8, "Ödənişli": 331.1},
+      "AzTU (İngilis)": {"Dövlət": 495.3, "Ödənişli": 200},
+      "LDU (Azərbaycan)": {"Dövlət": 421.0, "Ödənişli": 200},
+      "Xəzər Uni (İngilis)": {"Dövlət": 416.1, "Ödənişli": 416.1}
+    },
+    "lazimi_bacariqlar": ["analitik düşüncə", "makro/mikro iqtisadiyyat", "riyazi modelləşdirmə", "məlumat analizi"],
+    "is_imkanlari": ["İqtisadçı", "Maliyyə analitiki", "Bazar araşdırmaçısı", "Siyasət məsləhətçisi"],
+    "ortalama_maas": {"junior": "700-1100 AZN", "senior": "3500+ AZN"}
+  },
+
+  "2. Maliyyə": {
+    "universitetler": {
+      "UNEC (İngilis)": {"Dövlət": 636.7, "Ödənişli": 636.7},
+      "ADA (İngilis)": {"Dövlət": null, "Ödənişli": 579.6},
+      "UNEC (Azərbaycan)": {"Dövlət": 527.1, "Ödənişli": 527.1},
+      "Qarabağ Uni": {"Dövlət": 500.5, "Ödənişli": 500.5},
+      "BMU (İngilis)": {"Dövlət": 459.3, "Ödənişli": 258.4},
+      "MAA (Azərbaycan)": {"Dövlət": 461.1, "Ödənişli": 256.6},
+      "BDU (Azərbaycan)": {"Dövlət": 459.0, "Ödənişli": 353.5},
+      "NDU (Azərbaycan)": {"Dövlət": 463.5, "Ödənişli": 358.9},
+      "LDU (Azərbaycan)": {"Dövlət": 466.5, "Ödənişli": 200},
+      "Xəzər Uni (İngilis)": {"Dövlət": 457.4, "Ödənişli": 200}
+    },
+    "lazimi_bacariqlar": ["risk menecmenti", "investisiya analizi", "Excel/SQL", "maliyyə planlaması"],
+    "is_imkanlari": ["Maliyyə meneceri", "İnvestisiya bankiri", "Xəzinədar", "Sığorta mütəxəssisi"],
+    "ortalama_maas": {"junior": "800-1200 AZN", "senior": "4000+ AZN"}
+  },
+
+  "3. Biznesin idarə edilməsi": {
+    "universitetler": {
+      "BANM (İngilis)": {"Dövlət": 653.4, "Ödənişli": 653.4},
+      "UNEC (İngilis)": {"Dövlət": 610.2, "Ödənişli": 610.2},
+      "ADA (İngilis)": {"Dövlət": null, "Ödənişli": 572.4},
+      "BDU (Azərbaycan)": {"Dövlət": 506.6, "Ödənişli": 307.4},
+      "BMU (İngilis)": {"Dövlət": 481.1, "Ödənişli": 277.9},
+      "UNEC (Azərbaycan)": {"Dövlət": 473.4, "Ödənişli": 350.7},
+      "ADNSU (İngilis)": {"Dövlət": 475.0, "Ödənişli": 320.0},
+      "Xəzər Uni (İngilis)": {"Dövlət": 486.9, "Ödənişli": 246.4}
+    },
+    "lazimi_bacariqlar": ["liderlik", "strateji planlaşdırma", "təşkilatçılıq", "layihə menecmenti"],
+    "is_imkanlari": ["Biznes inkişaf meneceri", "Əməliyyat meneceri", "Sahibkar", "Layihə koordinatoru"],
+    "ortalama_maas": {"junior": "700-1100 AZN", "senior": "3500+ AZN"}
+  },
+
+  "4. Mühasibat": {
+    "universitetler": {
+      "UNEC (İngilis)": {"Dövlət": 597.0, "Ödənişli": 597.0},
+      "UNEC (Azərbaycan)": {"Dövlət": 421.2, "Ödənişli": 421.2},
+      "Qarabağ Uni": {"Dövlət": 375.8, "Ödənişli": 375.8},
+      "BMU (Azərbaycan)": {"Dövlət": 348.6, "Ödənişli": 348.6},
+      "NDU (Azərbaycan)": {"Dövlət": 351.2, "Ödənişli": 351.2},
+      "LDU (Azərbaycan)": {"Dövlət": 348.4, "Ödənişli": 200},
+      "SDU (Azərbaycan)": {"Dövlət": 348.5, "Ödənişli": 200},
+      "ADAU (Azərbaycan)": {"Dövlət": 349.6, "Ödənişli": 200},
+      "Xəzər Uni (İngilis)": {"Dövlət": 348.3, "Ödənişli": 200}
+    },
+    "lazimi_bacariqlar": ["maliyyə uçotu", "vergi qanunvericiliyi", "diqqətlilik", "1C proqramı"],
+    "is_imkanlari": ["Mühasib", "Auditor", "Vergi mütəxəssisi", "Maliyyə nəzarətçisi"],
+    "ortalama_maas": {"junior": "600-1000 AZN", "senior": "3000+ AZN"}
+  },
+
+  "5. Beynəlxalq ticarət və logistika": {
+    "universitetler": {
+      "UNEC (İngilis)": {"Dövlət": 573.8, "Ödənişli": 573.8},
+      "Gömrük Akad. (İngilis)": {"Dövlət": 466.8, "Ödənişli": 466.8},
+      "UNEC (Azərbaycan)": {"Dövlət": 405.5, "Ödənişli": 405.5},
+      "BMU (Azərbaycan)": {"Dövlət": 398.5, "Ödənişli": 200},
+      "BDU (Azərbaycan)": {"Dövlət": 396.1, "Ödənişli": 293.8},
+      "Qarabağ Uni": {"Dövlət": 382.7, "Ödənişli": 382.7},
+      "ADNSU (Azərbaycan)": {"Dövlət": 396.0, "Ödənişli": 291.0}
+    },
+    "lazimi_bacariqlar": ["təchizat zənciri idarəetməsi", "beynəlxalq hüquq", "xarici dillər", "gömrük işi"],
+    "is_imkanlari": ["Logistika meneceri", "Təchizat mütəxəssisi", "Gömrük brokeri", "İdxal-ixrac analitiki"],
+    "ortalama_maas": {"junior": "600-1100 AZN", "senior": "3000+ AZN"}
+  },
+
+  "6. Marketinq": {
+    "universitetler": {
+      "UNEC (Azərbaycan)": {"Dövlət": 379.1, "Ödənişli": 379.1},
+      "UNEC (Türk)": {"Dövlət": 361.1, "Ödənişli": 350.1},
+      "ADNSU (İngilis)": {"Dövlət": 361.3, "Ödənişli": 332.0},
+      "ADNSU (Azərbaycan)": {"Dövlət": 362.6, "Ödənişli": 282.5},
+      "BMU (Azərbaycan)": {"Dövlət": 361.7, "Ödənişli": 244.3},
+      "AMİU (İngilis)": {"Dövlət": 364.1, "Ödənişli": 291.2},
+      "Xəzər Uni (İngilis)": {"Dövlət": 368.9, "Ödənişli": 217.1}
+    },
+    "lazimi_bacariqlar": ["bazar araşdırması", "rəqəmsal marketinq", "yaradıcı düşüncə", "PR bacarıqları"],
+    "is_imkanlari": ["Marketoloq", "Brend menecer", "SMM mütəxəssisi", "Kreativ direktor"],
+    "ortalama_maas": {"junior": "600-1000 AZN", "senior": "2800+ AZN"}
+  },
+
+  "7. Dövlət və bələdiyyə idarəetməsi": {
+    "universitetler": {
+      "DİA (Azərbaycan)": {"Dövlət": 410.3, "Ödənişli": 410.3},
+      "UNEC (Azərbaycan)": {"Dövlət": 361.2, "Ödənişli": 361.2},
+      "BMU (Azərbaycan)": {"Dövlət": 385.0, "Ödənişli": 200},
+      "NDU (Azərbaycan)": {"Dövlət": 365.5, "Ödənişli": 260.9},
+      "Qarabağ Uni": {"Dövlət": 335.7, "Ödənişli": 335.7},
+      "LDU (Azərbaycan)": {"Dövlət": 373.2, "Ödənişli": 200}
+    },
+    "lazimi_bacariqlar": ["dövlət hüququ", "sosial idarəetmə", "ictimaiyyətlə əlaqələr", "siyasi analiz"],
+    "is_imkanlari": ["Dövlət qulluqçusu", "Bələdiyyə müşaviri", "İnzibati menecer", "QHT rəhbəri"],
+    "ortalama_maas": {"junior": "500-900 AZN", "senior": "2500+ AZN"}
+  },
+
+  "8. Menecment": {
+    "universitetler": {
+      "DİA (Azərbaycan)": {"Dövlət": 403.0, "Ödənişli": 403.0},
+      "BDU (Azərbaycan)": {"Dövlət": 390.9, "Ödənişli": 270.8},
+      "UNEC (Azərbaycan)": {"Dövlət": 389.3, "Ödənişli": 327.3},
+      "ADNSU (Azərbaycan)": {"Dövlət": 392.9, "Ödənişli": 254.0},
+      "Qarabağ Uni": {"Dövlət": 355.7, "Ödənişli": 355.7},
+      "MAA (Azərbaycan)": {"Dövlət": 389.7, "Ödənişli": 200},
+      "Xəzər Uni (İngilis)": {"Dövlət": 438.5, "Ödənişli": 200}
+    },
+    "lazimi_bacariqlar": ["təşkilati davranış", "insan resursları (HR)", "vaxtın idarə edilməsi", "liderlik"],
+    "is_imkanlari": ["HR menecer", "Satış meneceri", "Ofis rəhbəri", "Əməliyyat koordinatoru"],
+    "ortalama_maas": {"junior": "600-1000 AZN", "senior": "2500+ AZN"}
+  },
+
+  "9. Turizm işinin təşkili": {
+    "universitetler": {
+      "BDU (Azərbaycan)": {"Dövlət": 331.6, "Ödənişli": 331.6},
+      "ATMU (Azərbaycan)": {"Dövlət": 291.6, "Ödənişli": 291.6},
+      "SDU (Azərbaycan)": {"Dövlət": 290.7, "Ödənişli": 290.7},
+      "BMU (Azərbaycan)": {"Dövlət": 291.3, "Ödənişli": 200},
+      "Qarabağ Uni": {"Dövlət": 275.0, "Ödənişli": 275.0},
+      "UNEC (Zaqatala)": {"Dövlət": 278.5, "Ödənişli": 157.4},
+      "Xəzər Uni (İngilis)": {"Dövlət": 276.7, "Ödənişli": 276.7}
+    },
+    "lazimi_bacariqlar": ["müştəri xidmətləri", "xarici dillər", "tur planlaşdırma", "coğrafi biliklər"],
+    "is_imkanlari": ["Turizm agenti", "Otel meneceri", "Tur koordinatoru", "Rezervasiya mütəxəssisi"],
+    "ortalama_maas": {"junior": "500-900 AZN", "senior": "2000+ AZN"}
+  },
+
+  "10. Tarix və coğrafiya müəllimliyi": {
+    "universitetler": {
+      "ADPU (Azərbaycan)": {"Dövlət": 366.7, "Ödənişli": 366.7},
+      "Xəzər Uni (Azərbaycan)": {"Dövlət": 339.8, "Ödənişli": 339.8},
+      "SDU (Azərbaycan)": {"Dövlət": 316.2, "Ödənişli": 316.2},
+      "LDU (Azərbaycan)": {"Dövlət": 307.9, "Ödənişli": 218.1},
+      "GDU (Azərbaycan)": {"Dövlət": 308.2, "Ödənişli": 290.8}
+    },
+    "lazimi_bacariqlar": ["pedaqogika", "elmi tədqiqat", "natiqlik", "tarixi-coğrafi analiz"],
+    "is_imkanlari": ["Müəllim", "Tədqiqatçı", "Muzey bələdçisi", "Arxiv mütəxəssisi"],
+    "ortalama_maas": {"junior": "500-800 AZN", "senior": "1500+ AZN"}
+  },
+
+  "11. Sosiologiya": {
+    "universitetler": {
+      "BDU (İngilis)": {"Dövlət": 337.2, "Ödənişli": 337.2},
+      "BDU (Azərbaycan)": {"Dövlət": 331.1, "Ödənişli": 331.1},
+      "SDU (Azərbaycan)": {"Dövlət": 308.9, "Ödənişli": 200},
+      "ADMİU (Azərbaycan)": {"Dövlət": 306.1, "Ödənişli": 200}
+    },
+    "lazimi_bacariqlar": ["sosial tədqiqat metodları", "statistik analiz", "anketləşdirmə", "tənqidi düşüncə"],
+    "is_imkanlari": ["Sosioloq", "PR mütəxəssisi", "Sosial işçi", "İctimai rəy analitiki"],
+    "ortalama_maas": {"junior": "500-900 AZN", "senior": "2200+ AZN"}
+  },
+
+  "12. Statistika": {
+    "universitetler": {
+      "UNEC (Azərbaycan)": {"Dövlət": 351.5, "Ödənişli": 351.5},
+      "BDU (Azərbaycan)": {"Dövlət": 341.6, "Ödənişli": 341.6},
+      "AzTU (Azərbaycan)": {"Dövlət": 338.8, "Ödənişli": 200}
+    },
+    "lazimi_bacariqlar": ["riyazi statistika", "data mining", "proqram təminatı (R/SPSS)", "ehtimal nəzəriyyəsi"],
+    "is_imkanlari": ["Statistik", "Məlumat analitiki", "Demoqraf", "Sığorta aktuarisi"],
+    "ortalama_maas": {"junior": "700-1100 AZN", "senior": "3000+ AZN"}
+  },
+
+  "13. Coğrafiya müəllimliyi": {
+    "universitetler": {
+      "BDU (Azərbaycan)": {"Dövlət": 342.3, "Ödənişli": 342.3},
+      "NDU (Azərbaycan)": {"Dövlət": 332.2, "Ödənişli": 282.1},
+      "ADPU (Azərbaycan)": {"Dövlət": 327.7, "Ödənişli": 290.2},
+      "LDU (Azərbaycan)": {"Dövlət": 335.7, "Ödənişli": 200}
+    },
+    "lazimi_bacariqlar": ["fiziki coğrafiya", "pedaqoji metodika", "xəritəşünaslıq"],
+    "is_imkanlari": ["Coğrafiya müəllimi", "Təhsil eksperti", "Ekoloji maarifləndirici"],
+    "ortalama_maas": {"junior": "500-800 AZN", "senior": "1500+ AZN"}
+  },
+
+  "14. Davamlı inkişafın idarə edilməsi": {
+    "universitetler": {
+      "DİA (Azərbaycan)": {"Dövlət": 397.7, "Ödənişli": 397.7},
+      "BDU (Azərbaycan)": {"Dövlət": 360.0, "Ödənişli": 305.8},
+      "AMİU (Azərbaycan)": {"Dövlət": 360.3, "Ödənişli": 200}
+    },
+    "lazimi_bacariqlar": ["ESG standartları", "ekoloji menecment", "dayanıqlı iqtisadiyyat"],
+    "is_imkanlari": ["Davamlılıq üzrə mütəxəssis", "ESG analitiki", "Ekoloji layihə meneceri"],
+    "ortalama_maas": {"junior": "700-1200 AZN", "senior": "3000+ AZN"}
+  },
+
+  "15. Digər (Hidrometeorologiya, Turizm bələdçiliyi, Servis)": {
+    "universitetler": {
+      "BDU (Hidrometeorologiya)": {"Dövlət": 298.6, "Ödənişli": 200},
+      "ATMU (Turizm bələdçiliyi)": {"Dövlət": 283.1, "Ödənişli": 283.1},
+      "AzTU (Nəqliyyatda servis)": {"Dövlət": 294.5, "Ödənişli": 275.5},
+      "İdman Akad. (İdman menecmenti)": {"Dövlət": 258.6, "Ödənişli": 200}
+    },
+    "lazimi_bacariqlar": ["spesifik sahə bilikləri", "kommunikasiya", "texniki xidmət"],
+    "is_imkanlari": ["Meteoroloq", "Tur bələdçisi", "Servis meneceri", "İdman inzibatçısı"],
+    "ortalama_maas": {"junior": "500-900 AZN", "senior": "2200+ AZN"}
+  }
+}

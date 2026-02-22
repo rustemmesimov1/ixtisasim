@@ -1,0 +1,161 @@
+{
+  "1. Dizayn": {
+    "universitetler": {
+      "ADA Universiteti (İngilis)": {"Dövlət": null, "Ödənişli": 243.9},
+      "UNEC": {"Dövlət": 236.9, "Ödənişli": 203.6},
+      "BMU (İngilis)": {"Dövlət": 239.4, "Ödənişli": 228.0},
+      "BMU (Azərbaycan)": {"Dövlət": null, "Ödənişli": 187.9},
+      "AMİU (İngilis)": {"Dövlət": 227.6, "Ödənişli": 198.7},
+      "AMİU (Azərbaycan)": {"Dövlət": 64.8, "Ödənişli": 126.6},
+      "Rəssamlıq Akad.": {"Dövlət": 226.9, "Ödənişli": 115.3},
+      "ADMİU": {"Dövlət": 111.3, "Ödənişli": 134.0},
+      "NDU": {"Dövlət": 250.9, "Ödənişli": 175.9},
+      "AZTU (Gəncə)": {"Dövlət": 240.3, "Ödənişli": 166.5},
+      "ADAU (Gəncə)": {"Dövlət": null, "Ödənişli": 176.7},
+      "Qərbi Kaspi": {"Dövlət": null, "Ödənişli": 187.8},
+      "Xəzər Uni (İngilis)": {"Dövlət": null, "Ödənişli": 83.9},
+      "Qarabağ Uni": {"Dövlət": 182.2, "Ödənişli": 182.2}
+    },
+    "lazimi_bacariqlar": ["yaradıcı təfəkkür", "kompüter qrafikası (Adobe/AutoCAD)", "estetik zövq", "rəsm bacarığı"],
+    "is_imkanlari": ["Qrafik dizayner", "İnteryer dizayneri", "Modelyer", "UX/UI dizayner"],
+    "ortalama_maas": {"junior": "600-1000 AZN", "senior": "3000+ AZN"}
+  },
+
+  "2. Fiziki tərbiyə və çağırışaqədərki hazırlıq müəllimliyi": {
+    "universitetler": {
+      "İdman Akademiyası (AİA)": {"Dövlət": 159.5, "Ödənişli": 139.2},
+      "ADPU": {"Dövlət": 160.4, "Ödənişli": 135.5},
+      "Sumqayıt Dövlət Uni": {"Dövlət": 163.8, "Ödənişli": 136.6},
+      "Gəncə Dövlət Uni": {"Dövlət": 160.7, "Ödənişli": 131.7},
+      "Naxçıvan Dövlət Uni": {"Dövlət": 163.4, "Ödənişli": 123.7},
+      "BDU (Qazax filialı)": {"Dövlət": 176.4, "Ödənişli": 126.8}
+    },
+    "lazimi_bacariqlar": ["fiziki hazırlıq", "pedaqoji biliklər", "idman qaydaları", "intizam"],
+    "is_imkanlari": ["Bədən tərbiyəsi müəllimi", "Hərbi hazırlıq müəllimi", "Məşqçi"],
+    "ortalama_maas": {"junior": "500-800 AZN", "senior": "1500+ AZN"}
+  },
+
+  "3. Musiqi müəllimliyi": {
+    "universitetler": {
+      "Bakı Musiqi Akademiyası": {"Dövlət": 117.8, "Ödənişli": 117.8},
+      "Konservatoriya": {"Dövlət": 121.3, "Ödənişli": 121.3},
+      "ADPU": {"Dövlət": 108.9, "Ödənişli": 100.5},
+      "ADMİU": {"Dövlət": 115.7, "Ödənişli": 115.7},
+      "Gəncə Dövlət Uni": {"Dövlət": 109.7, "Ödənişli": 95.7},
+      "Lənkəran Dövlət Uni": {"Dövlət": null, "Ödənişli": 70.4},
+      "Qarabağ Uni": {"Dövlət": 87.0, "Ödənişli": 87.0},
+      "NDU": {"Dövlət": 123.6, "Ödənişli": 93.5}
+    },
+    "lazimi_bacariqlar": ["musiqi alətlərində ifa", "vokal bacarığı", "musiqi nəzəriyyəsi", "səbr"],
+    "is_imkanlari": ["Musiqi müəllimi", "Repetitor", "Xor rəhbəri", "Musiqi rəhbəri"],
+    "ortalama_maas": {"junior": "500-800 AZN", "senior": "1500+ AZN"}
+  },
+
+  "4. Təsviri incəsənət müəllimliyi": {
+    "universitetler": {
+      "Rəssamlıq Akad.": {"Dövlət": 172.8, "Ödənişli": 172.8},
+      "ADMİU": {"Dövlət": 166.8, "Ödənişli": 166.8},
+      "ADPU": {"Dövlət": 154.5, "Ödənişli": 145.1},
+      "Gəncə Dövlət Uni": {"Dövlət": 189.3, "Ödənişli": 103.6},
+      "Xəzər Uni": {"Dövlət": 155.5, "Ödənişli": 138.4},
+      "NMİ": {"Dövlət": null, "Ödənişli": 96.6},
+      "NDU": {"Dövlət": null, "Ödənişli": 109.0}
+    },
+    "lazimi_bacariqlar": ["rəngkarlıq", "heykəltəraşlıq əsasları", "incəsənət tarixi", "tədris metodikası"],
+    "is_imkanlari": ["Rəsm müəllimi", "Rəssam", "Dərnək rəhbəri"],
+    "ortalama_maas": {"junior": "500-800 AZN", "senior": "1500+ AZN"}
+  },
+
+  "5. Aktyor sənəti": {
+    "universitetler": {
+      "ADMİU": {"Dövlət": 178.8, "Ödənişli": 178.8},
+      "NDU": {"Dövlət": 63.3, "Ödənişli": 63.3}
+    },
+    "lazimi_bacariqlar": ["səhnə danışığı", "plastika", "emosional ifadə", "yaddaş"],
+    "is_imkanlari": ["Teatr aktyoru", "Kino aktyoru", "Aparıcı", "Dublyaj mütəxəssisi"],
+    "ortalama_maas": {"junior": "400-800 AZN", "senior": "2000+ AZN"}
+  },
+
+  "6. Instrumental ifaçılıq": {
+    "universitetler": {
+      "Bakı Musiqi Akademiyası": {"Dövlət": 179.6, "Ödənişli": 60.0},
+      "ADMİU": {"Dövlət": 124.4, "Ödənişli": 124.4},
+      "Konservatoriya": {"Dövlət": 75.6, "Ödənişli": 60.0},
+      "Qarabağ Uni": {"Dövlət": 130.8, "Ödənişli": 130.8}
+    },
+    "lazimi_bacariqlar": ["virtuoz ifa", "not bilikləri", "səhnə mədəniyyəti", "eşitmə qabiliyyəti"],
+    "is_imkanlari": ["Musiqiçi", "Orkestr ifaçısı", "Solo ifaçı"],
+    "ortalama_maas": {"junior": "500-900 AZN", "senior": "2500+ AZN"}
+  },
+
+  "7. Xoreoqrafiya sənəti": {
+    "universitetler": {
+      "Xoreoqrafiya Akad.": {"Dövlət": 46.0, "Ödənişli": 30.0}
+    },
+    "lazimi_bacariqlar": ["rəqs texnikası", "ritm duyğusu", "fiziki elastiklik", "artistizm"],
+    "is_imkanlari": ["Rəqqas", "Xoreoqraf", "Baletmeyster"],
+    "ortalama_maas": {"junior": "500-800 AZN", "senior": "2000+ AZN"}
+  },
+
+  "8. Rəngkarlıq, Qrafika, Heykəltəraşlıq": {
+    "universitetler": {
+      "Rəssamlıq Akad. (Rəngkarlıq)": {"Dövlət": 157.7, "Ödənişli": 76.8},
+      "Rəssamlıq Akad. (Heykəltəraşlıq)": {"Dövlət": 103.6, "Ödənişli": 102.5},
+      "ADMİU (Rəngkarlıq)": {"Dövlət": 168.1, "Ödənişli": 60.0},
+      "NDU (Rəngkarlıq)": {"Dövlət": 72.0, "Ödənişli": 93.5}
+    },
+    "lazimi_bacariqlar": ["kompozisiya", "rəng duyğusu", "həcm hissi", "yaradıcı təxəyyül"],
+    "is_imkanlari": ["Rəssam", "Heykəltəraş", "Restavrator", "İllüstratör"],
+    "ortalama_maas": {"junior": "500-900 AZN", "senior": "2500+ AZN"}
+  },
+
+  "9. Vokal sənəti və Xanəndəlik": {
+    "universitetler": {
+      "BMA (Akademik vokal)": {"Dövlət": 119.2, "Ödənişli": 60.0},
+      "Konservatoriya (Xanəndəlik)": {"Dövlət": 162.6, "Ödənişli": 121.6},
+      "ADMİU (Xanəndəlik)": {"Dövlət": 175.6, "Ödənişli": 62.8},
+      "Qarabağ Uni (Xanəndəlik)": {"Dövlət": 108.2, "Ödənişli": 108.2}
+    },
+    "lazimi_bacariqlar": ["səs tembri", "ifa üslubu", "səhnə performansı", "musiqi duyumu"],
+    "is_imkanlari": ["Müğənni", "Xanəndə", "Vokal müəllimi"],
+    "ortalama_maas": {"junior": "600-1000 AZN", "senior": "3000+ AZN"}
+  },
+
+  "10. Məşqçilik (İdman növləri üzrə)": {
+    "universitetler": {
+      "AİA - Gimnastika (İngilis)": {"Dövlət": 198.3, "Ödənişli": 60.0},
+      "AİA - Taekvando (İngilis)": {"Dövlət": 104.5, "Ödənişli": 77.5},
+      "AİA - Cüdo (İngilis)": {"Dövlət": null, "Ödənişli": 94.7},
+      "AİA - Voleybol (İngilis)": {"Dövlət": null, "Ödənişli": 84.9},
+      "AİA - Yunan-Roma güləşi (İngilis)": {"Dövlət": null, "Ödənişli": 120.1},
+      "AİA - Atletika (İngilis)": {"Dövlət": null, "Ödənişli": 97.8},
+      "AİA - Avarçəkmə, Basketbol, Həndbol (İngilis)": {"Dövlət": null, "Ödənişli": 60.0},
+      "AİA - Boks (Azərbaycan)": {"Dövlət": 113.3, "Ödənişli": 113.3},
+      "AİA - Güləş Sərbəst (Azərbaycan)": {"Dövlət": 109.4, "Ödənişli": 96.6},
+      "AİA - Güləş Yunan-Roma (Azərbaycan)": {"Dövlət": 110.1, "Ödənişli": 110.1},
+      "AİA - Cüdo (Azərbaycan)": {"Dövlət": 108.9, "Ödənişli": 94.9},
+      "AİA - Taekvando (Azərbaycan)": {"Dövlət": 103.6, "Ödənişli": 111.2},
+      "AİA - Ağırlıqqaldırma (Azərbaycan)": {"Dövlət": 107.8, "Ödənişli": 60.0},
+      "AİA - Karate (Azərbaycan)": {"Dövlət": 102.4, "Ödənişli": 60.0},
+      "AİA - Sambo (Azərbaycan)": {"Dövlət": 114.2, "Ödənişli": 114.1},
+      "AİA - Qılıncoynatma (Azərbaycan)": {"Dövlət": 108.0, "Ödənişli": 60.0},
+      "AİA - Futbol (Azərbaycan)": {"Dövlət": 102.2, "Ödənişli": 68.9},
+      "AİA - Voleybol (Azərbaycan)": {"Dövlət": 119.1, "Ödənişli": 90.8},
+      "AİA - Tennis (Azərbaycan)": {"Dövlət": 197.3, "Ödənişli": 60.0},
+      "AİA - Şahmat (Azərbaycan)": {"Dövlət": 131.2, "Ödənişli": 60.0},
+      "AİA - Basketbol (Azərbaycan)": {"Dövlət": null, "Ödənişli": 60.0},
+      "AİA - Üzgüçülük (Azərbaycan)": {"Dövlət": null, "Ödənişli": 60.0},
+      "AİA - Stolüstü tennis (Azərbaycan)": {"Dövlət": null, "Ödənişli": 60.0},
+      "AİA - Velosiped (Azərbaycan)": {"Dövlət": 106.2, "Ödənişli": 80.8},
+      "Gəncə Dövlət Uni - Futbol": {"Dövlət": 129.0, "Ödənişli": 110.3},
+      "Gəncə Dövlət Uni - Boks": {"Dövlət": 106.0, "Ödənişli": 81.0},
+      "Gəncə Dövlət Uni - Güləş": {"Dövlət": null, "Ödənişli": 106.6},
+      "Naxçıvan Dövlət Uni - Futbol": {"Dövlət": null, "Ödənişli": 98.4},
+      "Naxçıvan Dövlət Uni - Atletika": {"Dövlət": 131.4, "Ödənişli": 75.4},
+      "Naxçıvan Dövlət Uni - Basketbol": {"Dövlət": null, "Ödənişli": 60.0}
+    },
+    "lazimi_bacariqlar": ["peşəkar idman texnikası", "fiziologiya və anatomiya", "taktiki analiz", "psixoloji hazırlıq"],
+    "is_imkanlari": ["Professional klub məşqçisi", "Yığma komanda təlimçisi", "Fitness mütəxəssisi", "İdman məktəbi rəhbəri"],
+    "ortalama_maas": {"junior": "600-1200 AZN", "senior": "3000-10000+ AZN"}
+  }
+}
